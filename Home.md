@@ -1,42 +1,39 @@
-# Welcome
+# The IRTG Tool
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+Welcome to the documentation of the IRTG Tool!
 
-## Wiki features
+This is a tool for working with Interpreted Regular Tree Grammars
+(IRTGs). This tool supports natural-language parsing, translation, and
+training with a wide variety of grammar formalisms, based on an
+efficient implementation of tree automata.
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+The theoretical background is explained in the following research
+papers:
 
-The wiki itself is actually a mercurial repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+- [Koller & Kuhlmann, IWPT 2011](http://www.ling.uni-potsdam.de/~koller/showpaper.php?id=irtg-11):
+  Explains the basic formalism and sketches the basic parsing
+  algorithm.
+- [Koller & Kuhlmann, TAG+ 2012](http://www.ling.uni-potsdam.de/~koller/showpaper.php?id=tag-irtg):
+  Shows how tree-adjoining grammars (TAGs) can be expressed as IRTGs,
+  and discusses TAG parsing from the perspective of IRTGs.
+- [Büchse et al., ACL 2013](http://www.ling.uni-potsdam.de/~koller/papers/binarization-13.pdf):
+  Introduces a generic binarization algorithm for IRTGs.
+- [Koller, IWCS 2015](http://www.ling.uni-potsdam.de/~koller/showpaper.php?id=irtg-sgraph-15):
+  Shows how graph languages can be described using IRTGs, and walks
+  through a number of linguistically reasonable grammars for
+  graph-based semantic construction.
 
-Go ahead and try:
+The rest of this wiki explains how to use the IRTG Tool from the GUI,
+from the command line, and as a library.
 
-```
-$ hg clone https://tclup@bitbucket.org/tclup/alto/wiki
-```
-
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
-## Syntax highlighting
-
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
+1. [Installation](Installation)
+1. [Getting started](GettingStarted)
+1. [Graphical User Interface](GUI)
+1. [Algebras](Algebras)
+1. [Parsing](Parsing)
+1. [Decoding](Decoding)
+1. [Training](Training)
+1. [Performance](Performance)
+1. [Troubleshooting](Troubleshooting)
 
 
-Have fun!
