@@ -4,7 +4,9 @@ Once you have started the GUI, you should see a window titled "IRTG GUI". This i
 
 ![fileSmallPic.png](https://bitbucket.org/repo/ny94Mo/images/1909350504-fileSmallPic.png)
 
-You can load an IRTG grammar you have written by using the 'Load IRTG' option in the file dialogue. Examples of IRTGs can be found in the examples folder in the distribution you obtain if you clone this repository. Loading a grammar brings up a [Grammar Window](GrammarWindow). Example IRTG grammars can be found in the alto repository under "/examples" and end with ".irtg". The format for these grammars - as well as some alternative formats that the tool also understands - is described on the [codec](Codec) page.
+You can load an IRTG grammar from a file by using the "Load IRTG" option in the file dialogue. Examples of IRTGs can be found in the examples folder in the distribution you obtain if you clone this repository. Loading a grammar brings up a [Grammar Window](GrammarWindow). The format for IRTGs - as well as some alternative formats that the tool also understands - is described on the [codec](Codec) page.
+
+You can also load a tree automaton from a file by using the "Load Tree Automaton" option in the file dialogue. You can find an example for a simple tree automaton (here)[https://bitbucket.org/tclup/alto/downloads/SimpleTreeAutomaton.auto].
 
 ## Tools ##
 
