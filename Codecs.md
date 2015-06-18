@@ -10,10 +10,24 @@ For reference, here are the codecs that are currently defined in Alto. Each line
 |||-
 | IrtgInputCodec | InterpretedTreeAutomaton | Standard input codec for IRTGs
 | PcfgIrtgInputCodec | InterpretedTreeAutomaton | Reads a PCFG as an IRTG
-| BolinasHrgInputCodec | InterpretedTreeAutomaton | Reads HRG grammars for the Bolinas parser as IRTGs
+| BolinasHrgInputCodec | InterpretedTreeAutomaton | Reads HRG grammars for the [Bolinas](http://www.isi.edu/publications/licensed-sw/bolinas/) parser as IRTGs
 | TemplateIrtgInputCodec | TemplateInterpretedTreeAutomaton | Template IRTG
 | TreeAutomatonInputCodec | TreeAutomaton | Standard input codec for tree automata
-| TiburonTreeAutomatonInputCodec | TreeAutomaton | Reads a tree automaton in Tiburon format
+| TiburonTreeAutomatonInputCodec | TreeAutomaton | Reads a tree automaton in [Tiburon](http://www.isi.edu/licensed-sw/tiburon/) format
 | BottomUpTreeAutomatonInputCodec | TreeAutomaton | Reads bottom-up tree automata (Hanneforth style)
-| IsiAmrInputCodec | SGraph | Reads graphs in the ISI AMR-Bank format
+| IsiAmrInputCodec | SGraph | Reads graphs in the [ISI AMR-Bank](http://amr.isi.edu/) format
+
+
+## Output codecs ##
+
+There are fewer output codecs than input codecs, because many classes (such as InterpretedTreeAutomaton and TreeAutomaton) simply have toString methods that Alto calls to generate string representations for such objects. The output codecs below are mostly useful when several useful string representations are available for the same class of objects.
+
+Note that you can right-click on any value in the Alto GUI (i.e., the contents of the "value" panel in the derivation view) to display a context menu which lets you copy a string representation of that value to the clipboard. The context menu will contain all output codecs that are suitable for the type of that value.
+
+| Codec class | Object type | Description
+|||-
+| BolinasGraphOutputCodec | SGraph | Writes graphs in a format that [Bolinas](http://www.isi.edu/publications/licensed-sw/bolinas/) can read
+| SgraphAmrOutputCodec | SGraph | Writes graphs in the [ISI AMR-Bank](http://amr.isi.edu/) format
+| TikzSgraphOutputCodec | SGraph | Encodes graphs as Latex graph-drawing code
+| TikzQtreeOutputCodec | Tree | Encodes trees as Latex tree-drawing code
 
