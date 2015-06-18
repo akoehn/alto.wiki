@@ -6,14 +6,14 @@ For reference, here are the codecs that are currently defined in Alto. Each line
 
 ## Input codecs ##
 
-Codec class | Object type | Description |
------------------------------------------
-IrtgInputCodec | InterpretedTreeAutomaton | Standard input codec for IRTGs
-PcfgIrtgInputCodec | InterpretedTreeAutomaton | Reads a PCFG as an IRTG
-BolinasHrgInputCodec | InterpretedTreeAutomaton | Reads HRG grammars for the Bolinas parser as IRTGs
-TemplateIrtgInputCodec | TemplateInterpretedTreeAutomaton | Template IRTG
-TreeAutomatonInputCodec | TreeAutomaton | Standard input codec for tree automata
-TiburonTreeAutomatonInputCodec | TreeAutomaton | Reads a tree automaton in Tiburon format
-BottomUpTreeAutomatonInputCodec | TreeAutomaton | Reads bottom-up tree automata (Hanneforth style)
-IsiAmrInputCodec | SGraph | Reads graphs in the ISI AMR-Bank format
+| Codec class | Object type | Description
+|||-
+| IrtgInputCodec | InterpretedTreeAutomaton | Standard input codec for IRTGs
+| PcfgIrtgInputCodec | InterpretedTreeAutomaton | Reads a PCFG as an IRTG
+| BolinasHrgInputCodec | InterpretedTreeAutomaton | Reads HRG grammars for the Bolinas parser as IRTGs
+| TemplateIrtgInputCodec | TemplateInterpretedTreeAutomaton | Template IRTG
+| TreeAutomatonInputCodec | TreeAutomaton | Standard input codec for tree automata
+| TiburonTreeAutomatonInputCodec | TreeAutomaton | Reads a tree automaton in Tiburon format
+| BottomUpTreeAutomatonInputCodec | TreeAutomaton | Reads bottom-up tree automata (Hanneforth style)
+| IsiAmrInputCodec | SGraph | Reads graphs in the ISI AMR-Bank format
 
