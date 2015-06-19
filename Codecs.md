@@ -16,6 +16,7 @@ For reference, here are the codecs that are currently defined in Alto. Each line
 | TiburonTreeAutomatonInputCodec | TreeAutomaton | Reads a tree automaton in [Tiburon](http://www.isi.edu/licensed-sw/tiburon/) format
 | BottomUpTreeAutomatonInputCodec | TreeAutomaton | Reads bottom-up tree automata (Hanneforth style)
 | IsiAmrInputCodec | SGraph | Reads graphs in the [ISI AMR-Bank](http://amr.isi.edu/) format
+| PtbTreeInputCodec | Tree | Reads trees in Penn Treebank format
 
 
 ## Output codecs ##
