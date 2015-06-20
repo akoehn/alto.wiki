@@ -1,27 +1,34 @@
-# The IRTG Tool
+# The Alto parser
 
-Welcome to the documentation of the IRTG Tool!
+Welcome to Alto, the Algebraic Language Toolkit.
 
-This is a tool for working with Interpreted Regular Tree Grammars
-(IRTGs). This tool supports natural-language parsing, translation, and
-training with a wide variety of grammar formalisms, based on an
-efficient implementation of tree automata.
+## Introduction ##
 
-The theoretical background is explained in the following research
-papers:
+Alto is a parser and decoder for Interpreted Regular Tree Grammars (IRTGs). Its main features are:
 
-- [Koller & Kuhlmann, IWPT 2011](http://www.ling.uni-potsdam.de/~koller/showpaper.php?id=irtg-11):
-  Explains the basic formalism and sketches the basic parsing
-  algorithm.
-- [Koller & Kuhlmann, TAG+ 2012](http://www.ling.uni-potsdam.de/~koller/showpaper.php?id=tag-irtg):
-  Shows how tree-adjoining grammars (TAGs) can be expressed as IRTGs,
-  and discusses TAG parsing from the perspective of IRTGs.
-- [Büchse et al., ACL 2013](http://www.ling.uni-potsdam.de/~koller/papers/binarization-13.pdf):
-  Introduces a generic binarization algorithm for IRTGs.
-- [Koller, IWCS 2015](http://www.ling.uni-potsdam.de/~koller/showpaper.php?id=irtg-sgraph-15):
-  Shows how graph languages can be described using IRTGs, and walks
-  through a number of linguistically reasonable grammars for
-  graph-based semantic construction.
+- Represents grammars from a wide variety of popular grammar formalisms as IRTGs, including:
+  * Context-free grammars
+  * Tree-adjoining grammars (TAG)
+  * Tree automata and bottom-up tree transducers
+  * Synchronous context-free grammars, TAG, etc.
+  * Tree-to-string and string-to-tree transducers
+  * Synchronous Hyperedge Replacement Grammars (HRG): Alto is the [fastest published HRG parser in the world](http://www.ling.uni-potsdam.de/~koller/showpaper.php?id=sgraph-parsing-15)
+  * and many more
+- Implements chart-based algorithms for
+	- parsing
+	- synchronous parsing (with inputs from multiple sides of a synchronous grammar)
+	- decoding (to another side of a synchronous grammar)
+	- maximum likelihood and expectation maximization (EM) training
+	- binarization
+- Supports weighted/PFCG-style and log-linear probability models for all of these grammar formalisms.
+- Built for easy extensibility: implement your own grammar formalism by adding an [Algebra](Algebras) class, and use any of the Alto algorithms directly.
+- Comes with a GUI that provides access to most of these algorithms and visualizes parsing results.
+
+The basic theory of IRTGs is explained in [Koller & Kuhlmann, IWPT 2011](http://www.ling.uni-potsdam.de/~koller/showpaper.php?id=irtg-11). You can find more details on the [Literature](Literature) page.
+
+Alto is implemented in Java and can be downloaded [here](https://bitbucket.org/tclup/alto/downloads).
+
+## Table of Contents ##
 
 The rest of this wiki explains how to use the IRTG Tool from the GUI,
 from the command line, and as a library.
