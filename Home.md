@@ -7,13 +7,13 @@ Welcome to Alto, the Algebraic Language Toolkit.
 Alto is a parser and decoder for Interpreted Regular Tree Grammars (IRTGs). Its main features are:
 
 - Represents grammars from a wide variety of popular grammar formalisms as IRTGs, including:
-  - Context-free grammars
-  - Tree-adjoining grammars (TAG)
-  - Tree automata and bottom-up tree transducers
-  - Synchronous context-free grammars, TAG, etc.
-  - Tree-to-string and string-to-tree transducers
-  - Synchronous Hyperedge Replacement Grammars (HRG): Alto is the [fastest published HRG parser in the world](http://www.ling.uni-potsdam.de/~koller/showpaper.php?id=sgraph-parsing-15)
-  - and many more
+   - Context-free grammars
+   - Tree-adjoining grammars (TAG)
+   - Tree automata and bottom-up tree transducers
+   - Synchronous context-free grammars, TAG, etc.
+   - Tree-to-string and string-to-tree transducers
+   - Synchronous Hyperedge Replacement Grammars (HRG): Alto is the [fastest published HRG parser in the world](http://www.ling.uni-potsdam.de/~koller/showpaper.php?id=sgraph-parsing-15)
+   - and many more
 - Implements chart-based algorithms for
 	- parsing
 	- synchronous parsing (with inputs from multiple sides of a synchronous grammar)
