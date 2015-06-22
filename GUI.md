@@ -6,7 +6,7 @@ Once you have started the GUI, you should see a window titled "IRTG GUI". This i
 
 You can load an IRTG grammar from a file by using the "Load IRTG" option in the file dialogue. Examples of IRTGs can be found in the examples folder in the distribution you obtain if you clone this repository. Loading a grammar brings up a [Grammar Window](GrammarWindow). The format for IRTGs - as well as some alternative formats that the tool also understands - is described on the [codec](Codec) page.
 
-You can also load a tree automaton from a file by using the "Load Tree Automaton" option in the file dialogue. You can find an example for a simple tree automaton [here](https://bitbucket.org/tclup/alto/downloads/SimpleTreeAutomaton.auto). The format for specifying tree automata is also described on the [codec](Codec) page.
+You can also load a tree automaton from a file by using the "Load Tree Automaton" option in the file dialogue. You can find an example for a simple tree automaton [here](https://bitbucket.org/tclup/alto/downloads/SimpleTreeAutomaton.auto). The format for specifying tree automata is also described on the [codec](Codec) page. Loading a tree automaton will bring up a [Tree Automaton Window](TreeAutomatonWindow).
 
 ## Tools ##
 
