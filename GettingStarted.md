@@ -11,7 +11,7 @@ java -jar <FolderContainingJar>/irtg-<VersionNumber>-SNAPSHOT-jar-with-dependenc
 
 This should bring up the graphical user interface, which is described in more detail [here](GUI).
 
-# Using the shell #
+# Using the interactive IRTG tool #
 
 
 # Using the IRTG tool in your code #
