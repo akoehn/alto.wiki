@@ -14,3 +14,4 @@ You can also load a tree automaton from a file by using the "Load Tree Automaton
 
 Under the tools dialogue, you can currently compute the decomposition tree automaton for user specified input. The decomposition automaton encodes all expressions of an algebra that generate a given expression. When you choose this option, it will bring up another window which looks like this:
 
+![decomposition.png](https://bitbucket.org/repo/r5rjyK/images/2136054554-decomposition.png)
