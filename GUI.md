@@ -10,4 +10,4 @@ You can also load a tree automaton from a file by using the "Load Tree Automaton
 
 ## Tools ##
 
-![toolsPicSmall.png](https://bitbucket.org/repo/r5rjyK/images/3018424986-toolsPicSmall.png)
+![toolsPicSmall.png](https://bitbucket.org/repo/r5rjyK/images/2051863997-toolsPicSmall.png)
