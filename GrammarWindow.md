@@ -6,7 +6,7 @@ The grammar window gives a tabular summary of an IRTG. Each row gives a grammar 
 
 ## File ##
 
-The file dialogue offers all the options that are present in the main [GUI window](GUI). In addition it is possible to the tree automaton the IRTG is based on or the whole IRTG via the file dialogue. When saving a tree automaton, we recommend using the file extension '.auto' so the tool will recognize the format. When saving the IRTG for later use, we recommend using the file extension '.irtg'.
+The file dialogue offers all the options that are present in the main [GUI window](GUI). In addition it is possible to save the tree automaton the IRTG is based on or the whole IRTG via the file dialogue. When saving a tree automaton, we recommend using the file extension '.auto' so the tool will recognize the format. When saving the IRTG for later use, we recommend using the file extension '.irtg'.
 
 ## Tools ##
 
