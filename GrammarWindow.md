@@ -17,3 +17,9 @@ The tools dialogue option 'Show Language' brings up the [Language Window](Langua
 ![parseWindow.png](https://bitbucket.org/repo/r5rjyK/images/2933765846-parseWindow.png)
 
 In this window you can type in inputs for which the IRTG has an interpretation. Type in the inputs desired and ALTO will attempt to find a rule tree from the underlying tree automaton that is mapped by the interpretations to the specified inputs. The tool then opens a [Tree Automaton Window](TreeAutomatonWindow). Where the given tree automaton generates all the rule trees that fit the requirements.
+
+You can also use the binarization algorithm from [Büchse et. al. 2013](http://www.ling.uni-potsdam.de/~koller/papers/binarization-13.pdf) in order to binarize your IRTG rule by rule. After choosing the ``Binarize'' option from the tools dialogue a window for selecting some important tools for the process will open, which looks like this:
+
+![binarizeOptions.png](https://bitbucket.org/repo/r5rjyK/images/1124859874-binarizeOptions.png)
+
+here you can choose, for each interpretation in your current grammar, the [algebra](Algebras) used by the binary version of your grammar and the [seed](Seeds) used to generate binary versions of your rules. The program will then open a new grammar window for a new IRTG that has as many binary rules as possible.
