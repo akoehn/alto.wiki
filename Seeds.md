@@ -1,0 +1,1 @@
+# Regular Seeds for Binarization #
