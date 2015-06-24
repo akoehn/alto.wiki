@@ -4,5 +4,7 @@ The algebras are the workhorse of the IRTG framework, because they allow the for
 
 ## Implemented Algebras ##
 
+In this section we will explain the main capabilities of all the algebras, for information on how objects in the algebra can be written down, please see the [codec](Codec) page.
+
 
 ## The Algebra Interface and Writing your Own Algebra ##
