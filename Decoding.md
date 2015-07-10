@@ -21,5 +21,5 @@ The return set contains all the objects to which *any* joint parse for the input
 
 TreeAutomaton chart = irtg.parse(input);
 Tree<String> best = chart.viterbi();
-Object result = irtg.getInterpretation(nameOfDesiredInterpreationForOutput).interpret(best);
+Object result = irtg.getInterpretation(nameOfDesiredInterpretationForOutput).interpret(best);
 ```
