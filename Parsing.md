@@ -30,5 +30,12 @@ Object actualInputObject  = irtg.parseString(interpretationName,inputString);
 TreeAutomaton parseChart = irtg.parse(representations);
 ```
 
+### Shell ###
 
 ## Bulk Parsing ##
+
+Often you will want to parse a whole list of inputs. For this there are options for parsing a whole collection of data.
+
+### GUI ###
+
+Load an IRTG via the [file dialogue](GUI). There is a "Bulk Parse" option under the "Tools" dialogue. If you choose this option then you will be asked to select a file that is written according to the corpus [codec](Codec). Once you have chosen a corpus, you are then asked to select a file in which the parsing results are stored. Once bulk parsing is finished, the target file will contain a corpus in which a parse is associated with each corpus entry. This will be (one of) the highest weight parse(s).
