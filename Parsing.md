@@ -39,3 +39,24 @@ Often you will want to parse a whole list of inputs. For this there are options 
 ### GUI ###
 
 Load an IRTG via the [file dialogue](GUI). There is a "Bulk Parse" option under the "Tools" dialogue. If you choose this option then you will be asked to select a file that is written according to the corpus [codec](Codec). Once you have chosen a corpus, you are then asked to select a file in which the parsing results are stored. Once bulk parsing is finished, the target file will contain a corpus in which a parse is associated with each corpus entry. This will be (one of) the highest weight parse(s).
+
+### Code ###
+
+First you will need to actually obtain the corpus that you want to parse. For this can be achieved by calling:
+
+```
+#!java
+
+Corpus c = Corpus.readCorpus(reader, this);
+```
+Note that the corpus should have (a subset of) the same interpretations as the IRTG with which you are going to parse it. Now you can parse the corpus and give the results to a Consumer<Instance> consumer:
+
+
+```
+#!java
+
+bulkParse(c, filter, consumer, listener)
+```
+where the consumer will be given Instance objects that contain the original entries from the corpus plus there parse (or null if there is non). listener is a ProgressListener that is informed of the progress of parsing; may be null. Finally filter is a Predicate<Instance> that is used to select only a subset of Instances to parse.
+
+### Shell ###
