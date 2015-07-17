@@ -59,7 +59,7 @@ Note also that each rule in the grammar has a weight, written in square brackets
 
 You can now load `out.irtg` into the Alto GUI [as usual](A quick tutorial on semantic parsing with graphs). This opens a grammar window, like this:
 
-XXXXXX
+![Screen Shot 2015-07-17 at 19.53.56.png](https://bitbucket.org/repo/r5rjyK/images/4190804450-Screen%20Shot%202015-07-17%20at%2019.53.56.png)
 
 This grammar is a perfectly valid IRTG, but it has one huge disadvantage: It has rank 32 (i.e. contains rules with 32 nonterminals on the right-hand side), and the Alto parser will therefore need time O(n^33) to parse it. We need to *binarize* the grammar, i.e. bring it into a form where all rules have rank two, so we can parse it in time O(n^3).
 
@@ -67,14 +67,19 @@ Alto implements [a very generic algorithm for binarizing IRTGs](http://www.ling.
 
 Let's binarize the PTB grammar by selecting Tools -> Binarize. This will pop up a window like this one:
 
-XXXXXX
+![Screen Shot 2015-07-17 at 19.58.55.png](https://bitbucket.org/repo/r5rjyK/images/2835000579-Screen%20Shot%202015-07-17%20at%2019.58.55.png)
 
 As you can see, you need to specify for each interpretation a (binary) algebra and a regular seed. For the PTB grammar, we can use a StringAlgebra with a StringAlgebraSeed for the `string` interpretation, and a BinarizingTreeWithAritiesAlgebra with a BinarizingAlgebraSeed for the `tree` interpretation. Once you click "Ok", a progress bar will show the progress of the binarization algorithm. When it completes, a new IRTG window will open:
 
-XXXXX 
+![Screen Shot 2015-07-17 at 22.01.03.png](https://bitbucket.org/repo/r5rjyK/images/4277310190-Screen%20Shot%202015-07-17%20at%2022.01.03.png)
+
 Observe that the grammar has a few more rules than the original IRTG, but all rules are at most of rank two.
+
+If you like, you can save the binarized IRTG for future use, by selecting File -> Save IRTG:
+
+![Screen Shot 2015-07-17 at 22.00.26.png](https://bitbucket.org/repo/r5rjyK/images/1277862605-Screen%20Shot%202015-07-17%20at%2022.00.26.png)
 
 
 ## Bulk parsing the WSJ corpus ##
 
-
+TBD
