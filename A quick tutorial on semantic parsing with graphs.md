@@ -42,7 +42,7 @@ To try this, go back to the original window that shows hrg.irtg and select Tools
 
 As before, this will open a parse chart window. This time, it looks like this:
 
-XXX insert picture here XXX
+![Screen Shot 2015-07-17 at 18.39.33.png](https://bitbucket.org/repo/r5rjyK/images/1196402303-Screen%20Shot%202015-07-17%20at%2018.39.33.png)
 
 Observe that this chart contains nonterminals like `NP,[b<root> {b_b}]`, while the earlier chart for string parsing had nonterminals like `NP,0-2`. This is because we now need to represent parts of graphs in parsing, instead of parts of strings (= substrings).
 
