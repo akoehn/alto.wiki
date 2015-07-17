@@ -5,6 +5,7 @@ from the command line, and as a library.
 
 1. [Installation](Installation)
 1. [Getting started](GettingStarted)
+1. [Tutorials](Tutorials)
 1. [Graphical User Interface](GUI)
 1. [Shell Tool](Shell)
 1. [Algebras](Algebras)
