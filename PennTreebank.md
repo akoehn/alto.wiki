@@ -84,11 +84,10 @@ If you like, you can save the binarized IRTG for future use, by selecting File -
 
 You can now parse individual sentences using Tools -> Parse as usual:
 
-XXX
+![Screen Shot 2015-07-18 at 07.40.05.png](https://bitbucket.org/repo/r5rjyK/images/3338285523-Screen%20Shot%202015-07-18%20at%2007.40.05.png)
 
-XXX
+![Screen Shot 2015-07-18 at 07.40.13.png](https://bitbucket.org/repo/r5rjyK/images/681074143-Screen%20Shot%202015-07-18%20at%2007.40.13.png)
 
-XXX
+![Screen Shot 2015-07-18 at 07.40.44.png](https://bitbucket.org/repo/r5rjyK/images/3541308709-Screen%20Shot%202015-07-18%20at%2007.40.44.png)
 
-Bulk Parsing: TBD
-
+You can also parse an entire corpus in bulk. TBD: Write this.
