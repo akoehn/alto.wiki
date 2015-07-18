@@ -82,4 +82,13 @@ If you like, you can save the binarized IRTG for future use, by selecting File -
 
 ## Bulk parsing the WSJ corpus ##
 
-TBD
+You can now parse individual sentences using Tools -> Parse as usual:
+
+XXX
+
+XXX
+
+XXX
+
+Bulk Parsing: TBD
+
