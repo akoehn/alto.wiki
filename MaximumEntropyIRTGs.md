@@ -11,7 +11,7 @@ In this tutorial, we talk briefly about how to define, train, and use maximum-en
 
 Let's start with looking at an example grammar. Load the grammar `maxent-cfg.irtg` from the [examples archive](https://bitbucket.org/tclup/alto/downloads/alto-examples.zip) into Alto. At first glance, this grammar looks like an ordinary IRTG over the string algebra, representing a context-free grammar:
 
-XXXX
+![Screen Shot 2015-07-19 at 16.05.52.png](https://bitbucket.org/repo/r5rjyK/images/3603318273-Screen%20Shot%202015-07-19%20at%2016.05.52.png)
 
 However, a closer look at the grammar file reveals that unlike the IRTGs we have worked with so far, `maxent-cfg.irtg` defines a number of feature functions (after the `interpretation` block and before the first grammar rule):
 
@@ -37,11 +37,11 @@ If you look into the "Tools" window in Alto, you will see that the "Maximum Entr
 
 You can train weights for the features by selecting Tools -> Maximum Entropy -> Train and choosing a suitable annotated corpus (e.g., `pcfg-annotated-training.txt` from the examples distribution). After a short moment, this will open a new window showing weights for `f1` and `f2`:
 
-XXXXXX
+![Screen Shot 2015-07-19 at 16.36.39.png](https://bitbucket.org/repo/r5rjyK/images/1965484632-Screen%20Shot%202015-07-19%20at%2016.36.39.png)
 
 You can now go back to the grammar window for `maxent-cfg.irtg` and select Tools -> Parse to parse a sentence (e.g., "john watches the woman with the telescope"). Select Tools -> Show Language from chart window. This will open the language viewer for the two parse trees of the sentence. Observe that the weights are now no longer necessarily numbers between zero and one, but 64 and 0.043:
 
-XXXX
+![Screen Shot 2015-07-19 at 16.39.16.png](https://bitbucket.org/repo/r5rjyK/images/285265829-Screen%20Shot%202015-07-19%20at%2016.39.16.png)
 
 These are the scores of the two derivations, i.e. exp(w1*f1(t) + ... + wn*fn(t)). The conditional probabilities are obtained by normalizing to one; that is, the probability of the derivation with VP attachment is 64/64.043 = 0.9993.
 
