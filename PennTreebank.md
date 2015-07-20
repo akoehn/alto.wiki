@@ -90,4 +90,4 @@ You can now parse individual sentences using Tools -> Parse as usual:
 
 ![Screen Shot 2015-07-18 at 07.40.44.png](https://bitbucket.org/repo/r5rjyK/images/3541308709-Screen%20Shot%202015-07-18%20at%2007.40.44.png)
 
-You can also parse an entire corpus in bulk. TBD: Write this.
+You can also parse an entire corpus in [bulk](https://bitbucket.org/tclup/alto/wiki/Parsing). TBD: Write this.
