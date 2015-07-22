@@ -56,7 +56,7 @@ Load an IRTG via the [file dialogue](GUI). There is a "Bulk Parse" option under 
 
 ## Code ##
 
-Load your IRTG as explained above. First you will need to actually obtain the corpus that you want to parse. For this can be achieved by calling:
+Load your IRTG as explained above. First you will need to actually obtain the corpus that you want to parse. This can be achieved by calling:
 
 ```
 #!java
