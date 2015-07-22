@@ -78,10 +78,13 @@ which brings up the language view:
 
 ![elephantLanguage.png](https://bitbucket.org/repo/r5rjyK/images/2184678510-elephantLanguage.png)
 
-Here you can see the RTG trees that could have generated your input. You can scroll through the different possibilities by typing different numbers into the field at the bottom or using the forward and backward buttons at the bottom. Maybe you want to also see how the given rule tree is connected to your input, an easy way of doing this is adding another view:
+Here you can see the RTG trees that could have generated your input. You can scroll through the different possibilities by typing different numbers into the field at the bottom or using the forward and backward buttons at the bottom. Maybe y![saveElephant.png](https://bitbucket.org/repo/r5rjyK/images/466299342-saveElephant.png)ou want to also see how the given rule tree is connected to your input, an easy way of doing this is adding another view:
 
 ![addView.png](https://bitbucket.org/repo/r5rjyK/images/4069393605-addView.png)
 
 which add the term and value of the parse tree you are currently viewing:
 
 ![sideBySide.png](https://bitbucket.org/repo/r5rjyK/images/469644659-sideBySide.png)
+
+If you want to store your parsing results for later, simply go back to the window with the results and save them:
+
