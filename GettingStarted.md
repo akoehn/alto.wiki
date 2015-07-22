@@ -47,3 +47,11 @@ The simplest way to get started with parsing via the GUI, which can be started b
 
 java -jar PathToTheAltoJar/alto-<version>.jar
 ```
+
+This will bring up the GUI which looks something like this:
+
+![mainWindow.png](https://bitbucket.org/repo/r5rjyK/images/583301432-mainWindow.png)
+
+Now we can load the grammar:
+
+![load.png](https://bitbucket.org/repo/r5rjyK/images/3056038926-load.png)
