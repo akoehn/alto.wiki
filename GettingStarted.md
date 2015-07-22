@@ -90,4 +90,4 @@ If you want to store your parsing results for later, simply go back to the windo
 
 ![saveElephant.png](https://bitbucket.org/repo/r5rjyK/images/466299342-saveElephant.png)
 
-simply write the grammar to a file with the ending ".irtg" and you can load it later the same way we read the grammar with which we parsed.
+simply write the grammar to a file and you can load it later the same way we read the grammar with which we parsed.
