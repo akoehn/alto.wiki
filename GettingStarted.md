@@ -36,3 +36,14 @@ Each of these rules consist of two parts. The first part e.g. "S! -> r1(NP,VP)" 
 The second part of any grammar rule are the homomorphic images of the rule label. Here we only have one interpretation - "i" - so we only have to list one image. "*(?1,?2)" tells us that we interpret "r1(X,Y)" as "*(interpretation(X),interpretation(Y))". What "*" means, is defined by the algebra we gave at the beginning of the file. Note that every label like "r1" should have the same homomorpic images throughout and it is best practice to simply use a unique label for every rule in your grammar. Note that the images used here are fairly simplistic, but you can see more complex examples in the advanced tutorials.
 
 This concludes our first overview over what is in a grammar file. A more formal discussion can be found on the [codec](Codec) page.
+
+### Parsing from the GUI ###
+
+The simplest way to get started with parsing via the GUI, which can be started by calling:
+
+
+```
+#!shell
+
+java -jar PathToTheAltoJar/alto-<version>.jar
+```
