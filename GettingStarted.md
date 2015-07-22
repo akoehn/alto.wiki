@@ -1,28 +1,7 @@
-# Using the graphical user interface #
+# Getting Started with ALTO #
 
-We will assume that you have a copy of the irtg-<VersionNumber>-SNAPSHOT-jar-with-dependencies.jar already on your computer. if you do not have this .jar, then please visit the [installation](Installation) page. Use your shell to execute:
+The goal of this section of the wiki is teaching you the basics of working with Alto through examples. Once you have worked through the simple problems that are presented here, you can read more details in the other sections of the wiki, or learn to use more advanced features by reading the [tutorials](Tutorials).
 
+## Parsing with a Toy CFG Grammar ##
 
-```
-#!shell
-java -jar <FolderContainingJar>/irtg-<VersionNumber>-SNAPSHOT-jar-with-dependencies.jar
-
-```
-
-This should bring up the graphical user interface, which is described in more detail [here](GUI).
-
-# Using the interactive IRTG tool #
-
-We will assume that you have a copy of the irtg-<VersionNumber>-SNAPSHOT-jar-with-dependencies.jar already on your computer. if you do not have this .jar, then please visit the [installation](Installation) page. Use your shell to execute:
-
-
-```
-#!shell
-
-scala -cp jarLocation -Yrepl-sync -i init.scala
-```
-
-This should start the [shell tool](Shell).
-
-
-# Using the IRTG tool in your code #
+A good starting point for working with ALTO is the task of parsing with context free grammars. We will first explain how to do this via the graphical user interface and then show you how to use the tool from your own code.
