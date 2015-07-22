@@ -10,7 +10,7 @@ A good starting point for working with Alto is the task of parsing with context 
 
 Before we start parsing let us have a look at the structure of a grammar file. Specifically, we will look at an Interpreted Regular Tree Grammar (IRTG) which we use for CFG parsing. An IRTG generates trees - which are the parses we are interested in - and then turns them into outputs by applying interpretations to each node in the tree. An interpretation consists of an algebra and a mapping for each rule from tree nodes into terms in the algebra and variables.
 
-The grammar file we will be using is elephant.irtg from the examples. Like every IRTG grammar it starts by specifying which Interpretations are used. In this case there is only one, called string:
+The grammar file we will be using is elephant.irtg from the examples. Like every IRTG grammar it starts by specifying which Interpretations are used. In this case there is only one, called "i":
 
 
 ```
@@ -18,3 +18,17 @@ The grammar file we will be using is elephant.irtg from the examples. Like every
 interpretation i: de.up.ling.irtg.algebra.StringAlgebra
 
 ```
+
+After the name of the interpretation we specify the algebra it uses. In this case a string algebra which we generate a string output for use - as would any CFG. The specification of algebras is then followed rules of the form:
+
+```
+#!
+S! -> r1(NP,VP) 
+  [i] *(?1,?2)
+
+NP -> r2
+  [i] john
+
+```
+
+Each of these rules consist of two parts. The first part e.g. "S! -> r1(NP,VP)" specifies part of the Regular Tree Grammar used. This specific part tells us that we can generate a Tree from symbol "S" by taking a tree generated from "NP" and one generated from "VP" and putting them both under a "r1" node. The "!" indicates that trees generated from "S" are part of the language we are interested in i.e. "S" is a start symbol in traditional grammar terms. It is sufficient two write the "!" once. If we had another rule "S -> r"  then this would be a rule for the same "S" symbol and "r" would be a part of the language. It is also possible to have more than one symbol with "!" annotation. Note that the symbols "r1, r2 ..." must have fixed arities, this means that if you have "r1" with two symbols in the brackets, then you cannot have another rule where "r1" only encloses 0,1,3,4... symbols otherwise Alto will not accept the grammar as valid.
