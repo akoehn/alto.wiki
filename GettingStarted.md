@@ -66,4 +66,22 @@ for now you can ignore the weights - we will come back to them later. Now we are
 
 ![elephantPyjamas.png](https://bitbucket.org/repo/r5rjyK/images/1761352305-elephantPyjamas.png)
 
-After clicking O.k. in the last window, Alto will parse the sentence. In this case parsing means finding a new grammar that generates exactly that subset of the original RTG trees that could have been used to generate the input.
+After clicking O.k. in the last window, Alto will parse the sentence. In this case parsing means finding a new grammar that generates exactly that subset of the original RTG trees that could have been used to generate the input. The parsing result will look like this:
+
+![elephantChart.png](https://bitbucket.org/repo/r5rjyK/images/3926107148-elephantChart.png)
+
+Which is just another IRTG. In order to look at the results, we can use the visualization capabilities of Alto. Simply select the show language option:
+
+![showLanguage.png](https://bitbucket.org/repo/r5rjyK/images/2705494181-showLanguage.png)
+
+which brings up the language view:
+
+![elephantLanguage.png](https://bitbucket.org/repo/r5rjyK/images/2184678510-elephantLanguage.png)
+
+Here you can see the RTG trees that could have generated your input. You can scroll through the different possibilities by typing different numbers into the field at the bottom or using the forward and backward buttons at the bottom. Maybe you want to also see how the given rule tree is connected to your input, an easy way of doing this is adding another view:
+
+![addView.png](https://bitbucket.org/repo/r5rjyK/images/4069393605-addView.png)
+
+which add the term and value of the parse tree you are currently viewing:
+
+![sideBySide.png](https://bitbucket.org/repo/r5rjyK/images/469644659-sideBySide.png)
