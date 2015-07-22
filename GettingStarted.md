@@ -55,3 +55,15 @@ This will bring up the GUI which looks something like this:
 Now we can load the grammar:
 
 ![load.png](https://bitbucket.org/repo/r5rjyK/images/3056038926-load.png)
+
+which brings up a file loading dialogue in which you can select elephant.irtg. This brings up a window that shows you the grammar:
+
+![elephant.png](https://bitbucket.org/repo/r5rjyK/images/3738524382-elephant.png)
+
+for now you can ignore the weights - we will come back to them later. Now we are at the point were we can parse a sentence:
+
+![parse.png](https://bitbucket.org/repo/r5rjyK/images/2755853707-parse.png)
+
+![elephantPyjamas.png](https://bitbucket.org/repo/r5rjyK/images/1761352305-elephantPyjamas.png)
+
+After clicking O.k. in the last window, Alto will parse the sentence. In this case parsing means finding a new grammar that generates exactly that subset of the original RTG trees that could have been used to generate the input.
