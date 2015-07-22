@@ -93,3 +93,24 @@ If you want to store your parsing results for later, simply go back to the windo
 simply write the grammar to a file and you can load it later the same way we read the grammar with which we parsed.
 
 If you want to achieve more or less the same by using Alto directly from your code, you should have a look at the [parsing page](Parsing).
+
+## Using Weights ##
+
+The current grammar does not express any preferences concerning which rule tree should be picked from among the different options. If we want to encode some simple preferences, we can do so by using weights for rules. They will combine to give the weight of complete trees and we can prefer trees that have a higher weight.
+
+### Weights in the Grammar ###
+
+Among the examples, there is one that extends the "elephant.irtg" grammar we have been using so far with weights. It is appropriately called "elephant-weighted.irtg". If you open this grammar you will see that the rules are written with additional weights assigned to them:
+
+
+```
+#!
+
+S! -> r1(NP,VP)         [1.0]
+  [i] *(?1,?2)
+
+NP -> r2                [0.3]
+  [i] john
+```
+
+In this case the weights are intended as probabilities, so there is a 100% probability that a derivation from "S" uses the first rule, but only a 30% chance that a derivation from "NP" uses the second rule. In general you are not limited to probabilities and the numbers in the brackets may be any floating point numbers.
