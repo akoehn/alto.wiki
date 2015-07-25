@@ -12,7 +12,7 @@ from the command line, and as a library.
 1. [Parsing](Parsing)
 1. [Decoding](Decoding)
 1. [Training](Training)
-1. [Codecs](Codec)
+1. [Codecs](Codecs)
 1. [Performance](Performance)
 1. [Troubleshooting](Troubleshooting)
 
