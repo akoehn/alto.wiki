@@ -4,6 +4,21 @@ The easiest way of getting set up is to [download](https://bitbucket.org/tclup/i
 
 Alto requires a current (1.8) version of the [Java Runtime Environment (JRE)](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
+
+# Using the graphical user interface #
+
+We will assume that you have a copy of the irtg-<VersionNumber>-SNAPSHOT-jar-with-dependencies.jar already on your computer. if you do not have this .jar, then please visit the [installation](Installation) page. Use your shell to execute:
+
+
+```
+#!shell
+java -jar <alto>.jar
+
+```
+
+This should bring up the graphical user interface, which is described in more detail [here](GUI).
+
+
 # Compile from Source #
 
 Instead of downloading the Jar, you can also compile Alto from source. You need a [Mercurial](https://mercurial.selenic.com/) client and [Apache Maven](https://maven.apache.org/) to do this, in addition to the JDK 8. Be aware that if you use the cutting-edge source code, you will also get cutting-edge bugs.
@@ -32,17 +47,4 @@ You will find the results in `target/alto-<version>.jar` (for just the Alto clas
 #!shell
 java -jar target/alto-<version>-jar-with-dependencies.jar
 ```
-
-# Using the graphical user interface #
-
-We will assume that you have a copy of the irtg-<VersionNumber>-SNAPSHOT-jar-with-dependencies.jar already on your computer. if you do not have this .jar, then please visit the [installation](Installation) page. Use your shell to execute:
-
-
-```
-#!shell
-java -jar <alto>.jar
-
-```
-
-This should bring up the graphical user interface, which is described in more detail [here](GUI).
 
