@@ -62,7 +62,7 @@ Note also that each rule in the grammar has a weight, written in square brackets
 
 ## Loading and binarizing the grammar ##
 
-You can now load `out.irtg` into the Alto GUI [as usual](A quick tutorial on semantic parsing with graphs). This opens a grammar window, like this:
+You can now load `out.irtg` into the Alto GUI [as usual](GettingStarted). This opens a grammar window, like this:
 
 ![Screen Shot 2015-07-17 at 19.53.56.png](https://bitbucket.org/repo/r5rjyK/images/4190804450-Screen%20Shot%202015-07-17%20at%2019.53.56.png)
 
