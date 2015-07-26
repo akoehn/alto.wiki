@@ -2,7 +2,7 @@
 
 Now let's try to parse with a more complicated grammar: an IRTG with a string interpretation and graph interpretation, also known as "synchronous hyperedge replacement grammar".
 
-First, [download Alto](Installation) and [take some first steps](GettingStarted)
+First, [download Alto](Installation) and [take some first steps](GettingStarted).
 
 ## Loading a grammar ##
 
