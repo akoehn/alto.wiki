@@ -1,12 +1,14 @@
 # Download #
 
-The easiest way of getting set up is to [download](https://bitbucket.org/tclup/irtg/downloads) a jar that contains all the necessary java classes to get you started. The ALTO tool requires a current (1.8) version of the [Java Runtime Environment (JRE)](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Once you have these essentials, extract the jar (if you downloaded a package) and you are ready to [get started](GettingStarted) using the tools.
+The easiest way of getting set up is to [download](https://bitbucket.org/tclup/irtg/downloads) a Jar file that contains all the necessary java classes to get you started. Throughout this documentation, we will refer to this Jar file as `<alto>.jar`. In reality, it might be called e.g. `alto-2.0.jar`.
+
+Alto requires a current (1.8) version of the [Java Runtime Environment (JRE)](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
 # Compile from Source #
 
-ALTO can be installed using the [Apache Maven tool](https://maven.apache.org/). If you have maven installed you can then compile a version of the IRTG tool yourself in order to get the most up to date version (which also contains up date errors).
+Instead of downloading the Jar, you can also compile Alto from source. You need a [Mercurial](https://mercurial.selenic.com/) client and [Apache Maven](https://maven.apache.org/) to do this, in addition to the JDK 8. Be aware that if you use the cutting-edge source code, you will also get cutting-edge bugs.
 
-First you should clone this repository using 
+First, clone the repository:
 ```
 #!shell
 
@@ -14,18 +16,22 @@ hg clone https://www.bitbucket.org/tclup/irtg
 
 ```
 
-if you need help with this, visit the [Bitbucket 101](https://confluence.atlassian.com/display/BITBUCKET/Bitbucket+101).
+If you need help with this, visit the [Bitbucket 101](https://confluence.atlassian.com/display/BITBUCKET/Bitbucket+101).
 
-Once you have cloned the the repository you can compile the code from the shell by changing to the cloned folder and using:
-
+This creates a folder `alto` under your current working directory. Change to that folder and build Alto:
 
 ```
 #!shell
-mvn -Pfatjar clean install assembly:single
+mvn install
 
 ```
 
-If the creation of a .jar is successful, then you should find the result under <PathToYourClone>/target/irtg-1.1-SNAPSHOT-jar-with-dependencies.jar. From this point you are ready to [get started](GettingStarted).
+You will find the results in `target/alto-<version>.jar` (for just the Alto classes themselves) and `target/alto-<version>-jar-with-dependencies.jar` (for a "fat jar" that contains the Alto classes together with all libraries on which Alto depends). You can use `target/alto-<version>-jar-with-dependencies.jar` wherever we say `<alto>.jar` below; for instance, you can do
+
+```
+#!shell
+java -jar target/alto-<version>-jar-with-dependencies.jar
+```
 
 # Using the graphical user interface #
 
