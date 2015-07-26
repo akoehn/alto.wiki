@@ -2,6 +2,20 @@
 
 The goal of this section of the wiki is teaching you the basics of working with Alto through examples. Once you have worked through the simple problems that are presented here, you can read more details in the other sections of the wiki, or learn to use more advanced features by reading the [tutorials](Tutorials).
 
+We assume that you have [installed](Installation) Alto before you start.
+
+
+# Using the graphical user interface #
+
+Once you have installed Alto, start it in GUI mode as follows:
+
+```
+#!shell
+java -jar <alto>.jar
+
+```
+
+
 ## Parsing with a Toy CFG Grammar ##
 
 A good starting point for working with Alto is the task of parsing with context free grammars. We will first explain how to do this via the graphical user interface and then show you how to use the tool from your own code. First you will have to [get](Installation) Alto - simply [download](https://bitbucket.org/tclup/alto/downloads) the current version. While you are downloading the you should also obtain the [examples](https://bitbucket.org/tclup/alto/downloads/alto-examples.zip) zip-archive and unpack it in some examples folder of your choosing.
