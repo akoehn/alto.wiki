@@ -7,8 +7,7 @@ Alto requires a current (1.8) version of the [Java Runtime Environment (JRE)](ht
 
 # Using the graphical user interface #
 
-We will assume that you have a copy of the irtg-<VersionNumber>-SNAPSHOT-jar-with-dependencies.jar already on your computer. if you do not have this .jar, then please visit the [installation](Installation) page. Use your shell to execute:
-
+Once you have downloaded `<alto>.jar`, see if you can start it:
 
 ```
 #!shell
