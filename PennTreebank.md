@@ -12,7 +12,7 @@ In this tutorial, we will:
 Alto has a specific corpus format, which other corpora must be converted into before Alto can work with them. Luckily, Alto comes with a tool for converting treebanks in the Penn Treebank format into an annotated Alto corpus. You can call it as follows:
 
 ```
-java -cp alto-2.0.jar de.up.ling.irtg.script.PennTreebankConverter ..../pennTreebank/parsed/mrg/wsj/wsj.00.mrg
+java -cp <alto>.jar de.up.ling.irtg.script.PennTreebankConverter ..../pennTreebank/parsed/mrg/wsj/wsj.00.mrg
 ```
 
 This will read Section 00 of the WSJ corpus, and output two files. The file `out.txt` contains an annotated Alto corpus which contains  the strings and parse trees of the corpus. The file starts like this:
