@@ -74,7 +74,7 @@ Let's binarize the PTB grammar by selecting Tools -> Binarize. This will pop up 
 
 ![Screen Shot 2015-07-17 at 19.58.55.png](https://bitbucket.org/repo/r5rjyK/images/2835000579-Screen%20Shot%202015-07-17%20at%2019.58.55.png)
 
-As you can see, you need to specify for each interpretation a (binary) algebra and a regular seed. For the PTB grammar, we can use a StringAlgebra with a StringAlgebraSeed for the `string` interpretation, and a BinarizingTreeWithAritiesAlgebra with a BinarizingAlgebraSeed for the `tree` interpretation. Once you click "Ok", a progress bar will show the progress of the binarization algorithm. When it completes, a new IRTG window will open:
+As you can see, you need to specify for each interpretation a (binary) algebra and a regular seed. For the PTB grammar, we can use a StringAlgebra with a [StringAlgebraSeed](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/binarization/StringAlgebraSeed.html) for the `string` interpretation, and a BinarizingTreeWithAritiesAlgebra with a [BinarizingAlgebraSeed](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/binarization/BinarizingAlgebraSeed.html) for the `tree` interpretation. Once you click "Ok", a progress bar will show the progress of the binarization algorithm. When it completes, a new IRTG window will open:
 
 ![Screen Shot 2015-07-17 at 22.01.03.png](https://bitbucket.org/repo/r5rjyK/images/4277310190-Screen%20Shot%202015-07-17%20at%2022.01.03.png)
 
