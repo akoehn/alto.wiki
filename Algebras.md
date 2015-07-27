@@ -8,18 +8,18 @@ The interpretation function maps each symbol f of arity k to a k-place function 
 
 An IRTG generates a set of derivation trees and maps them to terms over some algebra, where they are then evaluated. See [Koller & Kuhlmann 2011](http://www.ling.uni-potsdam.de/~koller/showpaper.php?id=irtg-11) for the technical details.
 
-The following algebras are implemented in Alto:
+The following algebras are implemented in Alto. In the third column, we list the grammar formalism that an IRTG over this algebra represents.
 
-| Class | Description
-||-
-| [StringAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/StringAlgebra.html) | Strings with binary concatenation
-| [WideStringAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/WideStringAlgebra.html) | Strings with arbitrary-width concatenation
-| [TagStringAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/TagStringAlgebra.html) | Strings and string pairs with concatenation and wrapping operations, suitable for representing tree-adjoining grammars
-| [TreeAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/TreeAlgebra.html) | Trees with k-place tree construction f(t1,...,tk)
-| [TreeWithAritiesAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/TreeWithAritiesAlgebra.html) | Trees with operations that permit the same node label to appear with different numbers of children
-| [TagTreeAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/TagTreeAlgebra.html) | Trees and tree pairs with YIELD operations, suitable for representing tree-adjoining grammars
-| [SetAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/SetAlgebra.html) | Subsets of and relations over a given universe, with some set operations
-| [GraphAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/graph/GraphAlgebra.html) | Graphs and s-graphs, with the operations of the HR-algebra (merge, rename, forget)
+| Class | Description | Formalism
+|||-
+| [StringAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/StringAlgebra.html) | Strings with binary concatenation | context-free grammars
+| [WideStringAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/WideStringAlgebra.html) | Strings with arbitrary-width concatenation | context-free grammars
+| [TagStringAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/TagStringAlgebra.html) | Strings and string pairs with concatenation and wrapping operations, suitable for representing tree-adjoining grammars | TAG (strings)
+| [TreeAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/TreeAlgebra.html) | Trees with k-place tree construction f(t1,...,tk) | regular tree languages
+| [TreeWithAritiesAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/TreeWithAritiesAlgebra.html) | Trees with operations that permit the same node label to appear with different numbers of children | 
+| [TagTreeAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/TagTreeAlgebra.html) | Trees and tree pairs with YIELD operations, suitable for representing tree-adjoining grammars | TAG (derived trees)
+| [SetAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/SetAlgebra.html) | Subsets of and relations over a given universe, with some set operations |
+| [GraphAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/graph/GraphAlgebra.html) | Graphs and s-graphs, with the operations of the HR-algebra (merge, rename, forget) | Hyperedge Replacement Grammars
 
 Below, we explain some of the key algebras. You can also find more details in the Apidocs of the individual algebras, behind the links. We will then explain how you can implement your own algebra and use Alto to define grammars over it.
 
