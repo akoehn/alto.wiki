@@ -21,6 +21,8 @@ The following algebras are implemented in Alto. In the third column, we list the
 | [SetAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/SetAlgebra.html) | Subsets of and relations over a given universe, with some set operations |
 | [GraphAlgebra](http://www.ling.uni-potsdam.de/tcl/alto/apidocs/index.html?de/up/ling/irtg/algebra/graph/GraphAlgebra.html) | Graphs and s-graphs, with the operations of the HR-algebra (merge, rename, forget) | Hyperedge Replacement Grammars
 
+Using an IRTG with multiple interpretations, you can represent synchronous or transducer-like grammar formalisms. For instance, a grammar with two StringAlgebra interpretations is an [SCFG](http://dl.acm.org/citation.cfm?id=1268659); a grammar with two TreeAlgebra interpretations is a [bottom-up tree transducer](http://www.sciencedirect.com/science/article/pii/0304397582900986); a grammar with a StringAlgebra and a GraphAlgebra interpretation is a [synchronous HRG](http://aclweb.org/anthology/P/P13/P13-1091.pdf); and so on.
+
 Below, we explain some of the key algebras. You can also find more details in the Apidocs of the individual algebras, behind the links. We will then explain how you can implement your own algebra and use Alto to define grammars over it.
 
 ### String Algebra ###
