@@ -1,1 +1,3 @@
-This page explains how we obtained the data presented in our StatFSM and how to replicate our experiments.
+This page explains how we obtained the data presented in our StatFSM paper and how to replicate our experiments.
+
+The random automata we used in our evaluations can be found [here](https://bitbucket.org/tclup/alto/downloads/AISPaperRandomAutomata.tar.gz). Each folder in the archive has the form 'x_y' where 'x' corresponds to the 'l' parameter mentioned in the paper and '0.y' corresponds to the gamma parameter. There are five automata in every folder, written in the normal Alto format for tree automata. We computed the evaluation stats on each of them, but the general trends in the data were the same. The shell script and configuration files for generating the automata can be found
