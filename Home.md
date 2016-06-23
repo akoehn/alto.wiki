@@ -14,7 +14,7 @@ from the command line, and as a library.
 1. [Training](Training)
 1. [Codecs](Codecs)
 1. [Performance](Performance)
-1. [Adaptive Importance Sampling]
+1. [Adaptive Importance Sampling](AdaptiveImportanceSampling)
 1. [Troubleshooting](Troubleshooting)
 
 
