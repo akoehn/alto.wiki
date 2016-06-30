@@ -13,14 +13,16 @@ Next comes the actual task, in the (misnamed) row 'tree', which is executed for 
 1. previously defined variables,
 1. the '$' symbol for the main grammar (as an InterpretedTreeAutomaton object),
 1. <abc> for the input object given by the current corpus instance's interpretation abc. (where eg abc=graph)
-1. functions that are annotated with '@OperationAnnotation(code="xyz")' in the Alto source code (you refer to them with xyz). Constructors and static functions do not need a reference to the class they belong to, their 'code'-annotation must be unique within the whole Alto project. Non-static functions are called with a '.', as in '$.
+1. functions that are annotated with '@OperationAnnotation(code="xyz")' in the Alto source code (you refer to them with xyz). Constructors and static functions do not need a reference to the class they belong to, their 'code'-annotation must be unique within the whole Alto project. Non-static functions are called with a '.', as in '$.filter("graph", <graph>)', see example below;
+1. as a shortcut, $.[abc] refers to the interpretation abc of the grammar $ (also works for other IRTG variables that are not '$');
+1. \#0, \#1 etc to refer to additional data, see below.
 
 Example: 
 
 
 ```
 #!custom
-$.filter("graph", <graph>)
+filteredIRTG = $.filter("graph", <graph>)
 ```
 
 
@@ -34,6 +36,12 @@ referring to
 }
 ```
 
+A line starting with 'init' or 'global' is called once per corpus, and not once per instance. 'init' is called before all the instances, 'global' after. If an assignment of a global variable uses non-global variables, it is given the array of all values obtained for each instance.
+For a line starting with 'export', the value of this variable is entered as a result in the database for every run.
+
+Additionally, you can measure times with the commands 'starttime xyz' and 'stoptime xyz' where xyz is a name of your choosing.
+
+A full example task:
 
 ```
 #!custom
