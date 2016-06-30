@@ -71,9 +71,20 @@ in the folder where you want to run the next command-line step. You can then run
 java -cp PATH_TO_ALTO_JAR de.up.ling.irtg.laboratory.CommandLineInterface -taskID XY
 ```
 
-where XY refers to the ID in of the task you want to run, in the database. For help on further options, run the command without the -taskID option, or with the -h option.
+where XY refers to the ID in of the task you want to run, in the database. For help on further options, run the command without the -taskID option, or with the -h option (check this out, they are helpful).
 
 The results are automatically entered into the database, and for the potsdam database can be viewed [here](http://tcl.ling.uni-potsdam.de:5000).
 
+# Additional data #
 
+Sometimes you want to use larger strings as a parameter in your task, e.g. when you want to use the same task for different grammars, and do not want to create a new task entry in the database every time. You can do that by adding entries to the additional_data table of the database. When running the task, add the -data x y ... option, where x y etc. are the ID's of the entries in the additional_data table. In the task definition, the data is refered to with \#0, \#1 etc, in the order their ID's are mentioned in the '-data' option.
 
+Example: When a task with the code
+
+```
+#!custom
+var1 = #1
+var2 = #0
+```
+
+is run with the command-line option ```-data 25 7```, then var1 gets the string entered in the additional_data table with ID 7, and var2 the one with ID 25.
