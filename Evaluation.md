@@ -13,6 +13,7 @@ Next comes the actual task, in the (misnamed) row 'tree', which is executed for 
 1. previously defined variables,
 1. the '$' symbol for the main grammar (as an InterpretedTreeAutomaton object),
 1. <abc> for the input object given by the current corpus instance's interpretation abc. (where eg abc=graph)
+1. Strings in quotation marks, numbers e.g. in the format 0.001 (no quotationmarks)
 1. functions that are annotated with '@OperationAnnotation(code="xyz")' in the Alto source code (you refer to them with xyz). Constructors and static functions do not need a reference to the class they belong to, their 'code'-annotation must be unique within the whole Alto project. Non-static functions are called with a '.', as in '$.filter("graph", <graph>)', see example below;
 1. as a shortcut, $.[abc] refers to the interpretation abc of the grammar $ (also works for other IRTG variables that are not '$');
 1. \#0, \#1 etc to refer to additional data, see below.
