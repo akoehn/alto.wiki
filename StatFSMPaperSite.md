@@ -2,7 +2,9 @@ This page explains how we obtained the data presented in our StatFSM paper and h
 
 ## Random Automata ##
 
-The random automata we used in our evaluations can be found [here](https://bitbucket.org/tclup/alto/downloads/AISPaperRandomAutomata.tar.gz). Each folder in the archive has the form 'x_y' where 'x' corresponds to the 'l' parameter mentioned in the paper and '0.y' corresponds to the gamma parameter. There are five automata in every folder, written in the normal Alto format for tree automata. We computed the evaluation stats on each of them, but the general trends in the data were the same. The shell script and configuration files for generating the automata can be found [here](https://bitbucket.org/tclup/alto/downloads/AISPaperAutomataScript.zip). The configuration files have the following fields:
+The random automata we used in our evaluations can be found [here](https://bitbucket.org/tclup/alto/downloads/AISPaperRandomAutomata.tar.gz). Each folder in the archive has the form 'x_y' where 'x' corresponds to the 'l' parameter mentioned in the paper and '0.y' corresponds to the gamma parameter. There are five automata in every folder, written in the normal Alto format for tree automata. We computed the evaluation stats on each of them, but the general trends in the data were the same.
+
+The **shell script and configuration files** for generating the automata can be found [here](https://bitbucket.org/tclup/alto/downloads/AISPaperAutomataScript.zip). The configuration files have the following fields:
 
 folder - where to put the random automata once they have been generated
 
@@ -25,3 +27,5 @@ The data for the convergence analysis in the paper can be found [here](https://b
 The folders of measurements start their name with x_y where x is the l parameter and 0.y is the gamma parameter from the paper. If there is no additional _z number after the y, then the data was generated with 500 samples per round. Otherwise we used 2000 samples.
 
 The measurements are in a files of semicolon-separated values. Each column contains all the measurements made for a single round of adaption over all repetitions of the experiment and each row contains all the measurements made for one repetition over all its adaption rounds.
+
+The **shell script and configuration files** for generating the measurements data can be found
