@@ -16,4 +16,4 @@ seed - the random number seed that should be used, results *should* be the same 
 
 alpha - the gamma parameter from the paper
 
-The original automata were build with the jar with dependencies from [this version of the alto code](https://bitbucket.org/tclup/alto/commits/5af3a97be0055b2e72b62087da8eb9dc3198164d).
+The original automata were build with the jar with dependencies from [this version of the alto code](https://bitbucket.org/tclup/alto/commits/5af3a97be0055b2e72b62087da8eb9dc3198164d). The jar is put in the same folder as the script and the config files, then the script is executed.
