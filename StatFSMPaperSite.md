@@ -40,4 +40,4 @@ The **shell script and configuration files** for generating the measurements dat
 
 **Note that the results should be the same for two experiments if all input values are the same, but there may be variations in the implementation of the random number generator between platforms.**
 
-The java class that executes the experiments is de.up.ling.irtg.script.EvaluateSamplingFromRules which mostly just reads ín parameters and then defers to
+The java class that executes the experiments is de.up.ling.irtg.script.EvaluateSamplingFromRules which mostly just reads ín parameters, runs a configuration for the adaptive sampler and then evaluates the quality of the approximation of the uniform weighting function.
