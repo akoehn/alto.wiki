@@ -30,4 +30,4 @@ For the purposes of population sampling it is also possible to resample entries 
 
 flatten also resamples the trees and ensures that all samples are weighted by 1.0 / number of samples. It also invalidates all other settings.
 
-In order to reduce the threat of 
+In order to reduce the problem of underflow, it is also possible to compute unnormalised importance weights which are divided by a maximum value. This is done with makeMaxBase(boolean deterministic, double originalBase) where the original base is used iff there is not unnormalised importance weight for the given sampler that is larger than original base. If there is a larger value, then this value is used and returned after the method is finished.
