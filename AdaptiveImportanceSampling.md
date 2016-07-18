@@ -18,4 +18,6 @@ The parameters for adaSample and adaSampleMinimal are:
 
 ## TreeSample ##
 
-The class de.up.ling.irtg.sampling.TreeSample provides a container for importance samples. All values need to  be set externally. This is generally done by the adaSample and adaSampleMinimal methods of the AdaptiveImportanceSampler.
+The class de.up.ling.irtg.sampling. TreeSample provides a container for importance samples. All values need to  be set externally. This is generally done by the adaSample and adaSampleMinimal methods of the AdaptiveImportanceSampler.
+
+The class provides some additional methods to calculate normalised weights and to resample values. Resampling might invalidate the entries in the TreeSample.
