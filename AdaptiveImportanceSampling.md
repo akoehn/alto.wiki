@@ -26,3 +26,8 @@ The log proposal weight is the logarithm of the probability of drawing the sampl
 
 The class provides a method expoNormalize which computes the importance weights and then self-normalises them so that getSelfNormalizedWeight will return the correct values. If deterministic is set to true, the class will use the proposal weights, while if it is false the class will use the log sum proposal weights. The determinism is with respect to the proposal automaton. If the sampler assumed that the automaton is deterministic then the values for log sum proposal weight might not even be set.
 
+For the purposes of population sampling it is also possible to resample entries in a tree sample. This is done resampleWithNormalize; note that this invalidates all entries in the tree sample except the self normalised weight. You can also call just resample, which assumes that the weights have already been expoNormalized.
+
+flatten also resamples the trees and ensures that all samples are weighted by 1.0 / number of samples. It also invalidates all other settings.
+
+In order to reduce the threat of 
