@@ -4,4 +4,16 @@ The evaluation data and results from our paper at the ACL 2016 Workshop on stats
 
 ## Adaptive Importance Sampler ##
 
-The core class for adaptive importance sampling is de.up.ling.irtg.sampling.AdaptiveImportanceSampler. There are two methods which can be used to generate a sample: adaSample and adaSampleMinimal. Both implement the same sampling regime, but the former produces a list of all the samples that have been drawn, while the latter only returns the last sample that has been generated during the adaption process. This means that adaSampleMinimal usually uses much less memory. 
+The core class for adaptive importance sampling is de.up.ling.irtg.sampling.AdaptiveImportanceSampler. There are two methods which can be used to generate a sample: adaSample and adaSampleMinimal. Both implement the same sampling regime, but the former produces a list of all the samples that have been drawn, while the latter only returns the last sample that has been generated during the adaption process. This means that adaSampleMinimal usually uses much less memory.
+
+Both methods return (a list of) de.up.ling.irtg.sampling.TreeSample<Rule> of a given size (defined by the parameter populationSize). The sample returns the correct values for getLogPropWeight and getLogTargetWeight and if the proposal automaton is not deterministic (must be indicate by setting the parameter "deterministic" to false for the adaSample and adaSampleMinimal) then getLogSumWeight also indicates the correct sum of the probabilities of proposals for the different ways of generating a tree.
+
+The parameters for adaSample and adaSampleMinimal are:
+
+- rounds: how many rounds the adaption is run for
+- populationSize: how many samples to draw in each round
+- RuleWeighting: implements the adaption of the proposals and the target weights
+- deterministic: true if every tree can only be generated in a single way from the proposal automaton
+- reset: whether to call the reset method for the RuleWeighting, which removes all adaption that has been made
+
+
