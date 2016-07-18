@@ -22,4 +22,4 @@ The class de.up.ling.irtg.sampling. TreeSample provides a container for importan
 
 The class provides some additional methods to calculate normalised weights and to resample values. Resampling might invalidate the entries in the TreeSample.
 
-The log proposal weight is the logarithm of the probability of drawing the sample on the path on which it was drawn. The log sum proposal weight is logarithm of the probability of drawing the sample with one path through the automaton. 
+The log proposal weight is the logarithm of the probability of drawing the sample on the path on which it was drawn. The log sum proposal weight is logarithm of the probability of drawing the sample with one path through the automaton. The log target weight is the logarithm of the logarithm of the unnormalised target distribution for the samples.
