@@ -18,8 +18,11 @@ The parameters for adaSample and adaSampleMinimal are:
 
 ## TreeSample ##
 
-The class de.up.ling.irtg.sampling. TreeSample provides a container for importance samples. All values need to  be set externally. This is generally done by the adaSample and adaSampleMinimal methods of the AdaptiveImportanceSampler.
+The class de.up.ling.irtg.sampling.TreeSample provides a container for importance samples. All values need to  be set externally. This is generally done by the adaSample and adaSampleMinimal methods of the AdaptiveImportanceSampler.
 
 The class provides some additional methods to calculate normalised weights and to resample values. Resampling might invalidate the entries in the TreeSample.
 
 The log proposal weight is the logarithm of the probability of drawing the sample on the path on which it was drawn. The log sum proposal weight is logarithm of the probability of drawing the sample with one path through the automaton. The log target weight is the logarithm of the logarithm of the unnormalised target distribution for the samples.
+
+The class provides a method expoNormalize which computes the importance weights and then self-normalises them so that getSelfNormalizedWeight will return the correct values. If deterministic is set to true, the class will use the proposal weights, while if it is false the class will use the log sum proposal weights. The determinism is with respect to the proposal automaton. If the sampler assumed that the automaton is deterministic then the values for log sum proposal weight might not even be set.
+
