@@ -34,4 +34,5 @@ In order to reduce the problem of underflow, it is also possible to compute unno
 
 ### RuleWeighting ###
 
-This Interface is used to generate proposals and to compute the target weight. Since it creates proposals it also has to implement adaption. 
+This Interface is used to generate proposals and to compute the target weight. Since it creates proposals it also has to implement adaption. The interface includes the possibility of not compute the probabilities for proposals until they are needed. The method prepareProbability needs to be called before probabilities for rule proposals for a given state are valid. The method prepareStartProbability is required before probabilities for start states are valid.
+
