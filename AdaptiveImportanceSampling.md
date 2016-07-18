@@ -16,4 +16,6 @@ The parameters for adaSample and adaSampleMinimal are:
 - deterministic: true if every tree can only be generated in a single way from the proposal automaton
 - reset: whether to call the reset method for the RuleWeighting, which removes all adaption that has been made
 
+## TreeSample ##
 
+The class de.up.ling.irtg.sampling.TreeSample provides a container for importance samples. All values need to  be set externally. This is generally done by the adaSample and adaSampleMinimal methods of the AdaptiveImportanceSampler.
