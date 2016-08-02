@@ -1,6 +1,6 @@
 This page explains the use of the adaptive importance sampling tools that are included in Alto.
 
-The evaluation data and results from our paper at the ACL 2016 Workshop on statstical NLP and weighted automata are available on [the page for those experiments](StatFSMPaperSite).
+The evaluation data and results from our paper at the ACL 2016 Workshop on statstical NLP and weighted automata are available on [the page for those experiments](StatFSMPaperSite). You can find a revised (i.e. without the errors we caught after publication) version of the paper [here](https://drive.google.com/file/d/0B40-buIq0IDhdDNaZGVWZ19vRjA/view?pref=2&pli=1).
 
 ## Adaptive Importance Sampler ##
 
