@@ -74,7 +74,7 @@ java -cp PATH_TO_ALTO_JAR de.up.ling.irtg.laboratory.CommandLineInterface -taskI
 
 where XY refers to the ID in of the task you want to run, in the database. For help on further options, run the command without the -taskID option, or with the -h option (check this out, they are helpful).
 
-The results are automatically entered into the database, and for the potsdam database can be viewed [here](http://tcl.ling.uni-potsdam.de:5000).
+The results are automatically entered into the database.
 
 # Additional data #
 
