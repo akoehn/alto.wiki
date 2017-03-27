@@ -4,6 +4,7 @@ This wiki explains how to use the IRTG Tool from the GUI,
 from the command line, and as a library.
 
 1. [Installation](Installation)
+1. [Shell Scripts](Scripts)
 1. [Getting started](GettingStarted)
 1. [Tutorials](Tutorials)
 1. [Graphical User Interface](GUI)
@@ -18,7 +19,3 @@ from the command line, and as a library.
 1. [Adaptive Importance Sampling](AdaptiveImportanceSampling)
 1. [Troubleshooting](Troubleshooting)
 2. [Alto Lab](AltoLab)
-
-
-
-
