@@ -4,5 +4,10 @@ The scripts and their use can be summarized as follows:
 
 * acc - Alto Codec Converter
     * used to convert the encoding of object in a file
-    * usage is ```sh acc <inputfiles> [options]``` input file 
+    * usage is ```sh acc <inputfiles> [options]``` 
+    * for each input file an output file with the same name with ".conv" appended will be created overwriting existing files
+    * it is assumed that every line in the input files is either empty or encodes an instance to be converted and written into the output file
+    * the **input codec** must be specified using the --input-codec/-ic option
+    * the **output codec** must be specified using the --output-codec/-oc option
+    * further options can be listed using the --help option
 * agc - Alto
