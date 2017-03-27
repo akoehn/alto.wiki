@@ -17,3 +17,8 @@ The scripts and their use can be summarized as follows:
     * output is written to file if one is specified with option --output-file, otherwise it is written to stdout
     * input codec is determined, in this order, (a) from the --input-codec command-line argument if one is given, or (b) from the filename, if one is given and its extension can be resolved to an input codec
     * output codec is determined, in this order, (a) from the --output-codec command-line argument if one is given; (b) from the output file name if one was specified and its extension can be resolved to an output codec; (c) using the toString() method of the grammar object if no other output codec can be determined
+    * more options can be seen using the --help option
+* alab - Alto Lab Task Runner
+    * used to start tasks in Alto Lab
+    * ```sh alab [options] <task ID>```
+    * this script will be documented in more detail once Alto Lab is released
