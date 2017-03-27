@@ -1,0 +1,1 @@
+There are a number of shell scripts that automate common Alto tasks. These scripts can be downloaded
