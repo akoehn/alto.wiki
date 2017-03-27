@@ -2,5 +2,7 @@ There are a number of shell scripts that automate common Alto tasks. These scrip
 
 The scripts and their use can be summarized as follows:
 
-* acc - Alto Codec Converter: usage is ```sh acc <inputfiles> [options]```
+* acc - Alto Codec Converter
+** used to convert the encoding of object in a file
+** usage is ```sh acc <inputfiles> [options]``` input file 
 * agc - Alto
