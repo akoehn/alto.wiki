@@ -21,7 +21,8 @@ The scripts and their use can be summarized as follows:
 * alab - Alto Lab Task Runner
     * used to start tasks in Alto Lab
     * usage: ```sh alab [options] <task ID>```
-    * this script will be documented in more detail once Alto Lab is released
+    * for more information see [Alto Lab page](https://bitbucket.org/tclup/alto/wiki/AltoLab)
+    * options can be seen using --help option
 * ape - Alto Parsing Evaluator
     * used to read an input file and parse it's contents into an output file
     * usage is ```sh ape <inputfiles> [options]```
