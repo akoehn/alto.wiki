@@ -10,4 +10,10 @@ The scripts and their use can be summarized as follows:
     * the **input codec** must be specified using the --input-codec/-ic option
     * the **output codec** must be specified using the --output-codec/-oc option
     * further options can be listed using the --help option
-* agc - Alto
+* agc - Alto Grammar Converter
+    * used to convert between different encodings for grammars
+    * usage is ```sh agc <inputfiles> [options]```
+    * if no input files are specified, then grammar is read from stdin
+    * output is written to file if one is specified with option --output-file, otherwise it is written to stdout
+    * input codec is determined, in this order, (a) from the --input-codec command-line argument if one is given, or (b) from the filename, if one is given and its extension can be resolved to an input codec
+    * output codec is determined, in this order, (a) from the --output-codec command-line argument if one is given; (b) from the output file name if one was specified and its extension can be resolved to an output codec; (c) using the toString() method of the grammar object if no other output codec can be determined
