@@ -20,5 +20,14 @@ The scripts and their use can be summarized as follows:
     * more options can be seen using the --help option
 * alab - Alto Lab Task Runner
     * used to start tasks in Alto Lab
-    * ```sh alab [options] <task ID>```
+    * usage: ```sh alab [options] <task ID>```
     * this script will be documented in more detail once Alto Lab is released
+* ape - Alto Parsing Evaluator
+    * used to read an input file and parse it's contents into an output file
+    * usage is ```sh ape <inputfiles> [options]```
+    * option --grammar/-g must be used to specify grammar to be used
+    * input interpretations which are used must be specified with --input-interpretations / -I (use comma seperated list)
+    * output interpretations must be specified with -O option use -Okey=value to specify an output interpretation name / codec to be used pair
+    * use --out-corpus / -o to specify output file name
+    * if output are parse trees --parseeval option can be used to also print parseeval scores to stdout
+    * more options can be printed using --help
