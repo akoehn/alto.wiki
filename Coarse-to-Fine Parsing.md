@@ -7,3 +7,27 @@ A CoarseToFineParser instance always uses a fixed IRTG, FineToCoarseMapping, inp
 The simplest way to use a CoarseToFineParser is to call it's parse method on a string, which will try to parse the string into an object for the input algebra the CTF parser is using, apply CTF parsing and return a tree automaton representing the pruned, final parse chart. It is possible to parse objects directly using the parseObject and parseObjectSF methods. The former uses condensed intersection algorithms while the latter uses the sibling finder technique. condensed intersection is more suitable for grammars in which many rules have the same, simple homomorphic image, such as WSJ grammars. The sibling finder will be useful when homomorphic images are more complex.
 
 ## FineToCoarseMapping and Convenience Methods ##
+
+A FineToCoarseMapping specifies how fine nonterminals/states are resolved to more coarse ones. It must specify the number of levels (including the finest level, expressed by the grammar) and for each fine grained nonterminal a more coarse grained version. The latter is specified as an operation that accepts a nonterminal and maps it to another nonterminal - if a nonterminal is not to be coarsened, then it can be mapped to itself.
+
+There is a convenience method in CoarseToFineParser called makeCoarseToFineParser which will construct a full CoarseToFineParser using a string representation of a coarse to fine mapping. This representation takes the form:
+```
+__(
+      
+     coarse_nonterminal1 (
+              fine_nonterminal1_1  (
+                      even_finer_nonterminal1_1_1(
+                          .....
+                      )
+                      even_finer_nonterminal1_1_2(
+                          .....
+                      )
+              )
+              fine_nonterminal1_2 (
+                      ....
+              )
+      coarse_nonterminal2 (
+          ...
+      )
+     )
+```
