@@ -11,7 +11,7 @@ from the command line, and as a library.
 1. [Shell Tool](Shell)
 1. [Algebras](Algebras)
 1. [Parsing](Parsing)
-    8.1 [Coarse-To-Fine Parsing](CTFParsing)
+    .1 [Coarse-To-Fine Parsing](CTFParsing)
 1. [Decoding](Decoding)
 1. [Training](Training)
 1. [Codecs](Codecs)
