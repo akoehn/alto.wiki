@@ -1,0 +1,1 @@
+[Coarse-to-Fine Parsing](http://www.aclweb.org/anthology/N06-1022.pdf) is a pruning technique which can lead to significant increases in parsing speed.
