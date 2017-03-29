@@ -29,5 +29,7 @@ __(
       coarse_nonterminal2 (
           ...
       )
-     )
+   )
 ```
+
+Here "__" is a dummy symbol which is ignored and only serves to ensure that the mapping can be expressed as a tree with the finest nonterminals at the leaves. Nonterminals that do not occur in the tree are mapped to themselves at all levels.
