@@ -3,3 +3,7 @@
 ## Using CoarseToFineParser ##
 
 A CoarseToFineParser instance always uses a fixed IRTG, FineToCoarseMapping, input interpretation and threshold. The IRTG is the grammar on which parsing is ultimately based, it also provides the homomorphisms and algebras used. FineToCoarseMapping explains how to creates more coarse grammars from the basic, fine grained grammar expressed by the IRTG. CTF parsing always uses an input from a single, fixed interpretation of the IRTG. Finally the threshold controls how aggressively pruning is done. A rule is pruned and not replaced by finer versions if the combination of its outside weight times it's inside weight times the rule weight is less than the threshold times the weight of all trees on a given CTF level.
+
+The simplest way to use a CoarseToFineParser is to call it's parse method on a string, which will try to parse the string into an object for the input algebra the CTF parser is using, apply CTF parsing and return a tree automaton representing the pruned, final parse chart. It is possible to parse objects directly using the parseObject and parseObjectSF methods. The former uses condensed intersection algorithms while the latter uses the sibling finder technique. condensed intersection is more suitable for grammars in which many rules have the same, simple homomorphic image, such as WSJ grammars. The sibling finder will be useful when homomorphic images are more complex.
+
+## FineToCoarseMapping and Convenience Methods ##
