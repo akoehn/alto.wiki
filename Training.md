@@ -1,0 +1,1 @@
+This section of the Wiki will explain how to estimate rule probabilities for IRTGs in order to obtain generative models.
