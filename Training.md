@@ -6,9 +6,9 @@ This section of the Wiki will explain how to estimate rule probabilities for IRT
 
 For in order for derivations to be unambiguous with respect to the rules of the automaton which where used to generate the dervation, it is necessary that the rules of the automaton each use a different terminal. This is unproblematic for IRTGs, as the way the labels contribute to the language is determined only by their homomorphic images. Therefore, if any two rules use the same label, the label for on of the rules can be replaced with a new unique label, which is then associated with the same homomorphic images as the original label. This transformation must be applied before estimating probabilities from parse charts.
 
-### Maximum Likelihood Training Via the GUI ###
+### Maximum Likelihood Training via the GUI ###
 
-Maximum Likelihood training requires an annotated corpus file like the one shown here:
+Maximum Likelihood training requires an [annotated corpus](Corpora) file like the one shown here:
 
 
 ```
@@ -25,4 +25,8 @@ S(NP-SBJ(NP(NNP(Pierre),NNP(Vinken)),','(','),ADJP(NP(CD('61'),NNS(years)),JJ(ol
 r28(r10(r3(r1,r2),r4,r9(r7(r5,r6),r8),r4),r26(r11,r25(r12,r15(r13,r14),r21(r16,r20(r17,r18,r19)),r24(r22,r23))),r27)
 ```
 
-in which every instance is followed directly by a tree that expresses a derivation tree from the IRTG to be trained. If such a corpus is available, then training through the GUI is implemented by loading the IRTG to be trained from the ALTO GUI and
+in which every instance is followed directly by a tree that expresses a derivation tree from the IRTG to be trained. If such a corpus is available, then training through the GUI is implemented by loading the IRTG to be trained from the ALTO GUI, selecting "Maximum Likelihood Training" under "Tools" and then selecting the annotated corpus for which the grammar is to be trained.
+
+### Maximum Likelihood Training via Code ###
+
+For any IRTG it is possible to call the method trainML(Corpus trainingData). This method will work if each instance of the [Corpus](Corpora) is associated with derivation tree and if each rule of automaton that underlies the IRTG has a unique label. If the former condition is not met a NullPointerException will be thrown. If the latter condition is not met, then an UnsupportedOperationException will be thrown.
