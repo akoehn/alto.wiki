@@ -29,4 +29,4 @@ in which every instance is followed directly by a tree that expresses a derivati
 
 ### Maximum Likelihood Training via Code ###
 
-For any IRTG it is possible to call the method trainML(Corpus trainingData). This method will work if each instance of the [Corpus](Corpora) is associated with derivation tree and if each rule of automaton that underlies the IRTG has a unique label. If the former condition is not met a NullPointerException will be thrown. If the latter condition is not met, then an UnsupportedOperationException will be thrown.
+For any IRTG it is possible to call the method trainML(Corpus trainingData). This method will work if each instance of the [training data](Corpora) is associated with derivation tree and if each rule of automaton that underlies the IRTG has a unique label. If the former condition is not met a NullPointerException will be thrown. If the latter condition is not met, then an UnsupportedOperationException will be thrown.
