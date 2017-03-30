@@ -4,7 +4,7 @@ This section of the Wiki will explain how to estimate rule probabilities for IRT
 
 ### Preparing the Grammar ###
 
-For in order for derivations to be unambiguous with respect to the rules of the automaton which where used to generate the dervation, it is necessary that the rules of the automaton each use a different terminal. This is unproblematic for IRTGs, as the way the labels contribute to the language is determined only by their homomorphic images. Therefore, if any two rules use the same label, the label for on of the rules can be replaced with a new unique label, which is then associated with the same homomorphic images as the original label. This transformation must be applied before estimating probabilities from parse charts.
+For in order for derivation trees to be unambiguous with respect to the rules of the automaton which where used to generate them, it is necessary that the rules of the automaton each use a different terminal. Enforcing this condition is unproblematic for IRTGs, as the way the labels contribute to the language is determined only by their homomorphic images. Therefore, if any two rules use the same label, the label for one of the rules can be replaced with a new unique label. The new label is then associated with the same homomorphic images as the original one. This transformation must be applied before estimating probabilities from parse charts.
 
 ### Maximum Likelihood Training via the GUI ###
 
@@ -29,4 +29,4 @@ in which every instance is followed directly by a tree that expresses a derivati
 
 ### Maximum Likelihood Training via Code ###
 
-For any IRTG it is possible to call the method trainML(Corpus trainingData). This method will work if each instance of the [training data](Corpora) is associated with derivation tree and if each rule of automaton that underlies the IRTG has a unique label. If the former condition is not met a NullPointerException will be thrown. If the latter condition is not met, then an UnsupportedOperationException will be thrown.
+For any IRTG it is possible to call the method trainML(Corpus trainingData). This method will work if each instance of the [training data](Corpora) is associated with a derivation tree and if each rule of automaton that underlies the IRTG has a unique label. If the former condition is not met a NullPointerException will be thrown. If the latter condition is not met, then an UnsupportedOperationException will be thrown.
