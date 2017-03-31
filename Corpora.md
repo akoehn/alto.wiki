@@ -1,0 +1,1 @@
+This section will explain some core concepts related to corpora.
