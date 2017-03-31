@@ -74,3 +74,5 @@ bulkParse(c, filter, consumer, listener)
 where the consumer will be given Instance objects that contain the original entries from the corpus plus there parse (or null if there is non). listener is a ProgressListener that is informed of the progress of parsing; may be null. Finally filter is a Predicate<Instance> that is used to select only a subset of Instances to parse.
 
 ## Shell ##
+
+**This portion of the wiki is under construction, please contact us if you have any questions.**
