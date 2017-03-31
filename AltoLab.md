@@ -32,7 +32,7 @@ Concerning the code of a task: In each line, new object is computed, the syntax 
 1. previously defined variables,
 1. the '$' symbol for the main grammar (as an InterpretedTreeAutomaton object),
 1. <abc> for the input object given by the current corpus instance's interpretation abc (e.g. <graph> or <string>).
-1. Strings surrounded by double underscores (e.g. __teststring__), numbers e.g. in the format 0.001 (no quotation marks / underscores)
+1. Strings surrounded by double underscores (e.g. \_\_teststring\_\_), numbers e.g. in the format 0.001 (no quotation marks / underscores)
 1. functions that are annotated with '@OperationAnnotation(code="xyz")' in the Alto source code (you refer to them with xyz). Constructors and static functions do not need a reference to the class they belong to, their 'code'-annotation must be unique within the whole Alto project. Non-static functions are called with a '.', as in '$.filter("graph", <graph>)', see example below;
 1. as a shortcut, $.[abc] refers to the interpretation abc of the grammar $ (also works for other IRTG variables that are not '$');
 1. \#0, \#1 etc to refer to additional data, see below.
@@ -90,7 +90,7 @@ For help on further options, run the command with just the --help option (these 
 
 The results are automatically entered into the database.
 
-# Additional data #
+## Additional data #
 
 Sometimes you want to use larger strings as a parameter in your task, e.g. when you want to use the same task for different grammars, and do not want to create a new task entry in the database every time. When running the task, add the --data x y ... option, where x y etc. are the ID's of the entries in the additional_data table. In the task definition, the data is referred to with \#0, \#1 etc., in the order their ID's are mentioned in the '-data' option (here, \#0 would refer to x, and \#1 to y).
 
