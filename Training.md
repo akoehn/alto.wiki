@@ -51,3 +51,7 @@ the woman watches the woman
 ```
 
 To run EM training by selecting "Tools->EM Training" and then selecting a corpus to train on. Training might take some time, depending on both grammar and corpus size. The resulting trained grammar can be stored by using "File->Save IRTG".
+
+### Expectation Maximization ###
+
+The trainEM(Corpus trainingData, int iterations, double threshold, ProgressListener listener) in the IRTG class is used to train the IRTG using expectation maximization. "iteration" is the maximum number of iterations for which the EM training runs. "threshold" is the minimum amount by which the log-likelihood must improve in each iteration before the training is stopped.
