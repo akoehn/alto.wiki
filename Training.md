@@ -30,3 +30,9 @@ in which every instance is followed directly by a tree that expresses a derivati
 ### Maximum Likelihood Training via Code ###
 
 For any IRTG it is possible to call the method trainML(Corpus trainingData). This method will work if each instance of the [training data](Corpora) is associated with a derivation tree and if each rule of automaton that underlies the IRTG has a unique label. If the former condition is not met a NullPointerException will be thrown. If the latter condition is not met, then an UnsupportedOperationException will be thrown.
+
+## Maximum Likelihood via Expectation Maximization ##
+
+Expectation Maximization does not require explicitly given derivations. It is an iterative algorithm which will use numerical methods to approximate a local optimum of the rule weight settings with respect to the likelihood of the corpus.
+
+### Expectation Maximization from the GUI ###
