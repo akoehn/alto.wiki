@@ -23,6 +23,10 @@ altolab.password=pppppp
 
 Use the same username and password that you would use to login on the Alto Lab website.
 
+## Database structure
+
+Under construction. If you want to run Alto Lab on your own database, feel free to contact us.
+
 # Creating a new task #
 
 Create new tasks directly in the database. You can add new grammars and corpora in the Alto Lab web interface.
