@@ -31,3 +31,4 @@ This is an algebra over Lists of atomic words (strings). Its constants are all p
 
 ## The Algebra Interface and Writing your Own Algebra ##
 
+**This portion of the wiki is under construction, please contact us if you have any questions.**
