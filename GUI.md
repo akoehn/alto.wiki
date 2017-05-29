@@ -1,3 +1,11 @@
+# Graphical User Interface (GUI) #
+
+Start Alto in GUI mode as follows (see [Getting Started](GettingStarted) for details):
+
+```
+java -jar <alto.jar>
+```
+
 Once you have started the GUI, you should see a window titled "IRTG GUI". This is the starting point for everything that you can do with the GUI. There are three drop down menus and we will discuss each one in turn.
 
 ## File ##
