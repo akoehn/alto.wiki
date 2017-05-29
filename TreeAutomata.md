@@ -35,10 +35,10 @@ Furthermore, regular tree grammars (RTGs) can be brought into a normal form in w
 
 The [Alto GUI](GUI) has a menu item File -> Load Tree Automaton. Choose your automaton file (with extension `.auto`) and click "Open". This will open a window showing your tree automaton, which looks as follows:
 
-XXXXX
+![Screen Shot 2017-05-29 at 21.22.33.png](https://bitbucket.org/repo/r5rjyK/images/1820886092-Screen%20Shot%202017-05-29%20at%2021.22.33.png)
 
 The tree automaton window has a menu item Tools -> Show Language. This will open a language viewer, in which you can scroll through the different trees in the language of the automaton:
 
-XXXXX
+![Screen Shot 2017-05-29 at 21.24.32.png](https://bitbucket.org/repo/r5rjyK/images/3370816185-Screen%20Shot%202017-05-29%20at%2021.24.32.png)
 
 Notice that the status line shows both the number of trees in the language of your automaton, and the weight of the tree that is currently being displayed.
