@@ -42,3 +42,5 @@ The tree automaton window has a menu item Tools -> Show Language. This will open
 ![Screen Shot 2017-05-29 at 21.24.32.png](https://bitbucket.org/repo/r5rjyK/images/3370816185-Screen%20Shot%202017-05-29%20at%2021.24.32.png)
 
 Notice that the status line shows both the number of trees in the language of your automaton, and the weight of the tree that is currently being displayed.
+
+Note: If the menu item Tools -> Show Language is grayed out, double-check two things: (1) Is the tree automaton your active window? Some windows do not allow the "Show Language" function. (2) Does your tree automaton have an initial state (marked with exclamation point)? If not, then the language of your automaton is (trivially) empty, and there is no language to show.
