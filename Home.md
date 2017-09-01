@@ -21,4 +21,4 @@ from the command line, and as a library.
 1. [Adaptive Importance Sampling](AdaptiveImportanceSampling)
 1. [Troubleshooting](Troubleshooting)
 2. [Alto Lab](AltoLab)
-1. [INLG 2017](INLG 2017)
+1. [INLG 2017 paper](INLG2017)
