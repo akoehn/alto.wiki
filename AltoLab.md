@@ -16,7 +16,7 @@ export ALTO_JAR=/home/user/blah/alto-2.1.jar
 `alab` caches grammars and corpora that it downloads from Alto Lab in the directory `~/.alto`. It requires a configuration file at `~/.alto/alto.cfg`, which specifies how to connect to Alto Lab. A minimal configuration file looks as follows:
 
 ```
-altolab.baseurl=http://bla.com:5000/
+altolab.baseurl=http://bla.com/
 altolab.username=uuuuuu
 altolab.password=pppppp
 ```
