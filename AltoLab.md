@@ -39,7 +39,7 @@ Concerning the code of a task: In each line, new object is computed, the syntax 
 1. Strings surrounded by double underscores (e.g. \_\_teststring\_\_), numbers e.g. in the format 0.001 (no quotation marks / underscores)
 1. functions that are annotated with '@OperationAnnotation(code="xyz")' in the Alto source code (you refer to them with xyz). Constructors and static functions do not need a reference to the class they belong to, their 'code'-annotation must be unique within the whole Alto project. Non-static functions are called with a '.', as in '$.filter("graph", <graph>)', see example below;
 1. as a shortcut, $.[abc] refers to the interpretation abc of the grammar $ (also works for other IRTG variables that are not '$');
-1. \#0, \#1 etc to refer to additional data, see below.
+1. \#0, \#1 etc to refer to additional data, see below. \#\#0 etc reads the data one line per instance.
 
 
 Example: 
@@ -106,4 +106,4 @@ var1 = #1
 var2 = #0
 ```
 
-is run with the command-line option ```-data 25 7```, then var1 gets the additional_data entry in the database with ID 7, and var2 the one with ID 25.
+is run with the command-line option ```-data 25 7```, then var1 gets the additional_data entry in the database with ID 7, and var2 the one with ID 25. To read one line of the data per instance of the corpus, use \#\#0 and \#\#1 instead.
