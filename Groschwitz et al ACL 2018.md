@@ -42,3 +42,7 @@ Optionally, you can instead change these locations in `prepareACL2018data.sh`, p
 Where `<path-to-corpora>` is where you put your corpora and `<path-to-output-folder>` is where you want to put all the output of everything we're going to do
 
 This should print little messages like `copying training alto corpus to baseline location`, and will end with `everything is in <path-to-output-folder>`. Error messages are piped to log files inside the structure of your output folder.
+
+## File descriptions ##
+
+A description of the files produced by this pipeline can be found [here](https://bitbucket.org/tclup/alto/wiki/Data%20format%20of%20the%20Alto%20AMR%20pre-processor%20and%20aligner).
