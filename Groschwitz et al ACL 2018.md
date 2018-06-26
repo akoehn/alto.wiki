@@ -8,10 +8,10 @@ To prepare the corpora, follow these steps:
 
 (2) **Resources:** You should have 
 
-* the Stanford POS tagger `english-bidirectional-distsim.tagger`: to get this file, visit [https://nlp.stanford.edu/software/tagger.html](https://nlp.stanford.edu/software/tagger.html#Download), download the English POS tagger, unzip it, and get the file from `models/` 
-* the Stanford NER english.conll.4class.distsim.crf.ser.gz: to get this file, visit [https://nlp.stanford.edu/software/CRF-NER.html](https://nlp.stanford.edu/software/CRF-NER.html#Download) and download the NER. Unzip it and get the file from `classifiers/`
+* **Stanford POS** tagger `english-bidirectional-distsim.tagger`: to get this file, visit [https://nlp.stanford.edu/software/tagger.html](https://nlp.stanford.edu/software/tagger.html#Download), download the English POS tagger, unzip it, and get the file from `models/` 
+* **Stanford NER** tagger `english.conll.4class.distsim.crf.ser.gz`: to get this file, visit [https://nlp.stanford.edu/software/CRF-NER.html](https://nlp.stanford.edu/software/CRF-NER.html#Download) and download the NER. Unzip it and get the file from `classifiers/`
 * **Stanford parser** PCFG englishPCFG.txt: to get this file, visit [https://nlp.stanford.edu/software/lex-parser.html](https://nlp.stanford.edu/software/lex-parser.html), download the parser, and follow [https://nlp.stanford.edu/software/parser-faq.html#models](https://nlp.stanford.edu/software/parser-faq.html#models) FAQ 40 to generate the text file
-* Wordnet dict folder: to get WordNet, go to [https://wordnet.princeton.edu/download/current-version](https://wordnet.princeton.edu/download/current-version) and download the latest version (we used 3.0). 
+* **Wordnet** `dict/` folder: to get WordNet, go to [https://wordnet.princeton.edu/download/current-version](https://wordnet.princeton.edu/download/current-version) and download the latest version (we used 3.0). 
 
 (3) Make sure you have a subdirectory of `yourfolder` called `data` and put (symbolic links to):
 
