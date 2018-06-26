@@ -1,7 +1,9 @@
-# The Alto Wiki
+= The Alto Wiki =
 
 This wiki explains how to use the IRTG Tool from the GUI,
 from the command line, and as a library.
+
+<<toc / 1>>
 
 1. [Installation](Installation)
 1. [Shell Scripts](Scripts)
@@ -23,3 +25,4 @@ from the command line, and as a library.
 2. [Alto Lab](AltoLab)
 1. [INLG 2017 paper](INLG2017)
 1. [Supertagging](Supertagging)
+1. [AMR dependency parsing with a typed semantic algebra (ACL 2018)](Groschwitz et al ACL 2018)
