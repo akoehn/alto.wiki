@@ -1,12 +1,123 @@
 # AMR dependency parsing with a typed semantic algebra (Groschwitz et al ACL 2018) #
 
-## Preprocessing pipeline ##
+
+This is the PyTorch code used in 'AMR Dependency Parsing with a Typed Semantic Algebra' by Groschwitz et al., to be presented at ACL 2018 (see also https://arxiv.org/abs/1805.11465).
+Usage instructions, documentation, and links to pre-/postprocessing code will be provided in the coming weeks.
+You can find the slides from the ACL presentation in the [downloads section](https://bitbucket.org/tclup/amr-dependency/downloads/).
+
+# Usage
+
+You can run a tiny toy example as follows:
+
+Download the zipfile https://bitbucket.org/tclup/amr-dependency-test/downloads/amr-dependency-quickstart.zip and unzip it.
+In a terminal, change directories into the unzipped directory, and run:
+
+
+
+```bash
+cd scripts
+bash example.sh
+```
+
+You will find the results in `example/results/justDidIt/`. 
+
+If you have already pre-processed the data and just want to train and evaluate, run
+
+```bash
+cd scripts
+bash example-train-eval.sh
+```
+
+You will find the results in `example/results/<today's date and time>/`. 
+
+## Real Usage
+
+There are two ways to get our system working, and each has a different license. The first is the quick start method, and because it includes a bunch of other people's code, it's under a XXXX license. The second is to compile the Jar file from source, and to get your own WordNet and Stanford parser, POS tagger, and NER. Maven will get all the dependencies locally on your machine, so this is distributed under a YYYY license. 
+
+### Quick start guide
+
+The quick start version includes a Jar file with dependencies which are under a XXXX license, and parts of WordNet and some Standford NLP files. We therefore release this under a XXXX license as well. If you want to be able to have a YYYY license for our work, you'll want to use the other version.
+
+Download the zipfile https://bitbucket.org/tclup/amr-dependency-test/downloads/amr-dependency-quickstart.zip and unzip it.
+In a terminal, change directories into the unzipped directory.
+
+It is in here that you will make a directory `<my-corpus>` for the corpus you're using. An example is included in the folder `example/`. In `<my-corpus>` you should have a directory called `corpus` containing directories `training`, `dev`, and `test`, each containing a text file eg `training.txt`.  This is the format of the LDC AMR corpora, so you just have to put your LCD AMR corpus here and name the parent `corpus`. 
+In `<my-corpus>` you also need to put the initial word embeddings. Call the file `embeddings.txt`. See below for a description of the file format.
+
+You probably want to do a quick test run with the mini-example above before you do anything with your real corpus. Once you've checked that that's running correctly, you can run the pipeline on your corpus.
+
+To replicate our results, choose a subdirectory name for the output `<my-output>`, and run
+
+```bash
+    bash justDoIt.sh <my-corpus> <my-output>
+```
+
+This will preprocess the data, train the model, and evaluate both the dev and test sets. It will use non-joint training for the supertags and dependencies, and if after trying to parse the corpus for N hours there are any unparsed graphs, it will replace them with single-node dummy graphs.
+
+The script that will allow you to control just about everything is `everything.sh`. To see your options, run it with the `-h` option to bring up the help menu:
+
+```console
+
+yourcomputer:scripts you$ bash everything.sh -h
+Everything from preprocessing through evaluation. 
+
+ Required arguments: 
+ 
+	 -m main directory where corpus lives 
+	 -s subdirectory of maindir/results/ where the action takes place 
+options: 
+	 -j joint training (flag; default false) 
+	 -f final run: include test corpus in eval (flag; default false) 
+	 -p parser (projective-parser (default), mixed, or jamr-style) 
+	 -t tags (default tags) 
+	 -e edges (default edges) 
+	 -g string algebra (StringAlgebra (default), TupleAlgebra, or StringWrapAlgebra) 
+	 -u check for unparsed graphs 
+	 -x don't rerun the preprocessing (only use if you have the preprocessing done) 
+	 -b number of batches (default 50) 
+	 -n number of epochs (default 50) 
+	 -c config file suffix, not including hyphen. eg with joint training, -c "mine" uses configJoint-mine.yaml. (default "", yielding eg configJoint.yaml) 
+	 -l learning rate (default 0.004) 
+	 -y suffix for docker-train yml files, not including hyphen. eg with joint training, -y "mine" uses docker-joint-train-mine.yml. (default "", yielding eg docker-joint-train.yml)
+	 -h bring up this menu
+
+```
+
+You only need to preprocess the data once. Once you have, you should always call `everything.sh` with the `-x` option to avoid wasting time reprocessing it. 
+
+All the defaults in `everything.sh` are the ones we used: if you don't use the option, it'll automatically use our value. 
+
+
+
+### Changing the docker files (-c and -y options)
+
+If you change the docker config files, save them with a suffix and use the `-c` option to call the right config files. For example, if you change `configTags.yaml` then save it as, eg, `configTags-changed.yaml`, and use the option `-c "changed"`. If you're doing non-joint trianing, you'll also have the save a version of the edges config file with the same suffix: `configEdges-changed.yaml`, even if you didn't change it.
+
+If you change the docker training files, save them with a suffix and use the `-y` option to call the right config files. For example, if you change `docker-tags-train.yml` and then save it as, eg `docker-tags-train-changed.yml`, then use the option `-y changed`. If you're doing non-joint training, you'll also have to save a version of the edges training file with the same suffix: `docker-edges-train-changed.yml`, even if you didn't change it.
+
+If you change the other docker files (eg `docker-tags-predict.yml`) and give them a different name, then you need to change them in the bash script `train-eval-exp.sh` at the top of the file.
+
+The output will appear in `<my-corpus>/results/<my-output>/`. In this directory you will also find a file `varLog` with a record of all the parameters (such as learning rate) and the environmental variable settings. 
+
+
+# Files
+
+## Embeddings
+
+I don't know what these are supposed to look like.
+
+
+
+
+
+
+# The preprocessing part of the pipeline #
 
 To prepare the corpora, follow these steps:
 
-(1) **Make sure everything's in the right place.** You should have the bash script `prepareACL2018data.sh` and the Alto jar file (version SNAPSHOT-2.3) all in the same folder, call it `yourfolder`. You can download these files from our [downloads page](https://bitbucket.org/tclup/alto/downloads/), or compile Alto yourself (this documentation is written for commit `d0a06fe`) and copy the script from below.
+You should have the AMR corpora you want downloaded, and they should have subdirectories called `training`, `dev,` and `test` (this is e.g. the case in the LDC corpora in the subfolder `data/amrs/split/`).
 
-You should also have the AMR corpora you want downloaded, and they should have subdirectories called `training`, `dev,` and `test` (this is e.g. the case in the LDC corpora in the subfolder `data/amrs/split/`). We will refer to this location as `<path-to-corpora>` below.
+(1) 
 
 (2) **Resources:** You should have 
 
@@ -167,3 +278,8 @@ eval $testEvalCMD
 printf "\neverything is in $outputPath\n"
 
 ```
+
+
+# Acknowledgements
+
+Credit goes to Stefan Gruenewald for providing the foundation for this code.
