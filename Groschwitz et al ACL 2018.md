@@ -137,8 +137,9 @@ The output will appear in `<my-corpus>/results/<my-output>/`. In this directory 
 
 2. To prepare the real data, train the model, and evaluate it, see the quickstart guide.
 
+# The Pipeline #
 
-# The preprocessing part of the pipeline #
+## Preprocessing ##
 
 `everything.sh` runs this part of the pipeline, but if you just want to prepare the corpora, follow these steps:
 
@@ -187,6 +188,36 @@ Optionally, you can instead change these locations in `prepareACL2018data.sh`, p
 Where `<path-to-corpus>` is where you put your corpora and `<path-to-output-folder>` is where you want to put all the output of everything we're going to do. (The scripts we provide for the rest of the pipeline will assume you have a subfolder of `amr-dependency` named for your corpus, eg `littleprince`, and the output of this preprocessing in a folder called `data`, so you might want to use eg `littleprince/data` for your output folder.)
 
 This should print little messages like `copying training alto corpus to baseline location`, and will end with `everything is in <path-to-output-folder>`. Error messages are piped to `<path-to-output-folder>/preprocessLog`.
+
+## Training ##
+
+Network training is done in Docker.
+You can train on the GPU or CPU. The docker files are for CPU, but you can convert them to GPU docker files with, for example, `nvidia-docker-compose`. Make sure the resulting file have the same names as the originals **(?)**
+
+**train.sh is out of date and does not run the training alone. It needs to set a bunch of environmental variables to work right.**
+
+## Predicting ##
+
+The predictions of the network for the corpora is done in Docker. You can train on the GPU or CPU. The docker files are for CPU, but you can convert them to GPU docker files with, for example, `nvidia-docker-compose`. Make sure the resulting file have the same names as the originals **(?)**
+
+**There's no bash file that just predicts**
+
+## Evaluating ##
+
+`evaluate.sh` runs all three evaluation steps. Run `bash evaluate.sh -h` to pull up the help menu and find out what parameters to give it.
+
+### Decoding ###
+
+The default parser is the projective parser. The second parser in the paper, the Fixed-Tree Parser, isn't currently in this repository. You can run it by itself with `projective.sh`, but you need to look inside the file to see what arguments to give it.
+
+### Relabeling ###
+
+`relabel.sh` relabels the delexicalised graphs with the predicted labels from the network. 
+
+### Smatch score calculation ###
+
+`smatch.sh` compares the predicted graphs to the gold graphs for each corpus and reports the Smatch score. The results are store in a file called `smatch.txt` inside the deepest directories of each branch, eg `amr-dependency/example/results/<today's date>/parser_out/projective-parser/dev/non-joint/smatch.txt` has the smatch score for the dev set of the mini-example from the run I did today with non-joint training.
+
 
 # File descriptions #
 
