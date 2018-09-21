@@ -7,7 +7,7 @@ You can find the slides from the ACL presentation in the [downloads section](htt
 
 # Usage
 
-There are two ways to get our system working, and each has a different license. The first is the quick start method, and because it includes a bunch of other people's code, it's under a XXXX license. The second is to compile the Jar file from source, and to get your own WordNet and Stanford parser, POS tagger, and NER. Maven will get all the dependencies locally on your machine, so this is distributed under a YYYY license. 
+There are two ways to get our system working, and each has a different license. The first is the quick start method, and because it includes a bunch of other people's code, it's under a GPL license. The second is to compile the Jar file from source, and to get your own WordNet and Stanford parser, POS tagger, and NER. Maven will get all the dependencies locally on your machine, so this is distributed under a YYYY license. 
 
 ## Tiny toy example
 
@@ -106,7 +106,7 @@ The output will appear in `<my-corpus>/results/<my-output>/`. In this directory 
 
 
 
-## YYYY Licensed Version Guide ##
+## GPL Licensed Version Guide ##
 
 1. Download  the zipfile https://bitbucket.org/tclup/amr-dependency-test/downloads/amr-dependency.zip and unzip it.
 2. Get Alto: download the source code for Alto from https://bitbucket.org/tclup/alto/src/default/ and compile it with Maven
