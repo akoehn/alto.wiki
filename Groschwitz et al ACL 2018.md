@@ -7,7 +7,7 @@ You can find the slides from the ACL presentation in the [downloads section](htt
 
 # Usage
 
-There are two ways to get our system working, and each has a different license. The first is the quick start method, and because it includes a bunch of other people's code, it's under a GPL license. The second is to compile the Jar file from source, and to get your own WordNet and Stanford parser, POS tagger, and NER. Maven will get all the dependencies locally on your machine, so this is distributed under a YYYY license. 
+There are two ways to get our system working, and each has a different license. The first is the quick start method, and because it includes a bunch of other people's code, it's under a GPL license. The second is to compile the Jar file from source, and to get your own WordNet and Stanford parser, POS tagger, and NER. Maven will get all the dependencies locally on your machine, so this is distributed under an MIT license. 
 
 ## Tiny toy example
 
@@ -39,7 +39,7 @@ You will find the results in `example/results/<today's date and time>/`.
 
 ## Quick start guide
 
-The quick start version includes a Jar file with dependencies which are under a XXXX license, and parts of WordNet and some Standford NLP files. We therefore release this under a XXXX license as well. If you want to be able to have a YYYY license for our work, you'll want to use the other version.
+The quick start version includes a Jar file with dependencies which are under a GPL license, and parts of WordNet and some Standford NLP files. We therefore release this under a GPL license as well. If you want to be able to have an MIT license for our work, you'll want to use the other version.
 
 Download the zipfile https://bitbucket.org/tclup/amr-dependency-test/downloads/amr-dependency-quickstart.zip and unzip it.
 In a terminal, change directories into the unzipped directory.
