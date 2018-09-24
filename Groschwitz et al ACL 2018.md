@@ -1,9 +1,9 @@
 # AMR dependency parsing with a typed semantic algebra (Groschwitz et al ACL 2018) #
 
 
-This is the PyTorch code used in 'AMR Dependency Parsing with a Typed Semantic Algebra' by Groschwitz et al., to be presented at ACL 2018 (see also https://arxiv.org/abs/1805.11465).
+This is the code used in [AMR Dependency Parsing with a Typed Semantic Algebra](https://aclanthology.coli.uni-saarland.de/papers/P18-1170/p18-1170) by Groschwitz et al.,  ACL 2018.
 Usage instructions, documentation, and links to pre-/postprocessing code will be provided in the coming weeks.
-You can find the slides from the ACL presentation in the [downloads section](https://bitbucket.org/tclup/amr-dependency/downloads/).
+You can find the [slides](https://bitbucket.org/tclup/amr-dependency/downloads/groschwitz-acl2018-slides.pdf) from the ACL presentation in the [downloads section](https://bitbucket.org/tclup/amr-dependency/downloads/).
 
 # Usage
 
