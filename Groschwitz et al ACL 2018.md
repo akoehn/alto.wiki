@@ -222,7 +222,11 @@ The default parser is the projective parser. The second parser in the paper, the
 # File descriptions #
 
 * A description of the files produced by the preprocessing pipeline can be found [here](https://bitbucket.org/tclup/alto/wiki/Data%20format%20of%20the%20Alto%20AMR%20pre-processor%20and%20aligner).
-* Embeddings -- **TODO ??**
+* Embeddings: The embeddings file should be in the [GloVe](https://nlp.stanford.edu/projects/glove/) format, i.e. one word per line, each line containing the word and then all vector entries, all separated with single spaces. See the quick start guide above for exact placement of the file (a more flexible placement of the file is planned in the future). The embeddings file for the toy example is included.
+
+# Running on GPU #
+
+Our code supports using a single GPU for training, but above setup with docker runs on CPU. How to enable GPU support for docker (or how to do it if you choose not to run docker) may depend on your system setup. On the coli servers in Saarbrucken, we use [nvidia-docker-compose](https://github.com/eywalker/nvidia-docker-compose).
 
 # Acknowledgements
 
