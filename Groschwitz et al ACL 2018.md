@@ -194,13 +194,13 @@ This should print little messages like `copying training alto corpus to baseline
 Network training is done in Docker.
 You can train on the GPU or CPU. The docker files are for CPU, but you can convert them to GPU docker files with, for example, `nvidia-docker-compose`. Make sure the resulting file have the same names as the originals **(?)**
 
-**train.sh is out of date and does not run the training alone. It needs to set a bunch of environmental variables to work right.**
+There is currently no bash script that runs only training. If you want to train only, yoou can comment out parts of `train-eval-exp.sh` and run that.
 
 ## Predicting ##
 
 The predictions of the network for the corpora is done in Docker. You can train on the GPU or CPU. The docker files are for CPU, but you can convert them to GPU docker files with, for example, `nvidia-docker-compose`. Make sure the resulting file have the same names as the originals **(?)**
 
-**There's no bash file that just predicts**
+There's currently no bash file that just predicts.
 
 ## Evaluating ##
 
@@ -222,7 +222,7 @@ The default parser is the projective parser. The second parser in the paper, the
 # File descriptions #
 
 * A description of the files produced by the preprocessing pipeline can be found [here](https://bitbucket.org/tclup/alto/wiki/Data%20format%20of%20the%20Alto%20AMR%20pre-processor%20and%20aligner).
-* Embeddings -- TODO ??
+* Embeddings -- **TODO ??**
 
 # Acknowledgements
 
