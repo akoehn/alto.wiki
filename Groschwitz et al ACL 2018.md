@@ -106,7 +106,7 @@ The output will appear in `<my-corpus>/results/<my-output>/`. In this directory 
 
 
 
-## GPL Licensed Version Guide ##
+## MIT Licensed Version Guide ##
 
 1. Download  the zipfile https://bitbucket.org/tclup/amr-dependency-test/downloads/amr-dependency.zip and unzip it.
 2. Get Alto: download the source code for Alto from https://bitbucket.org/tclup/alto/src/default/ and compile it with Maven
