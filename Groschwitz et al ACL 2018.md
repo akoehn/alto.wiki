@@ -44,7 +44,7 @@ The quick start version includes a Jar file with dependencies which are under a 
 Download the zipfile https://bitbucket.org/tclup/amr-dependency-test/downloads/amr-dependency-quickstart.zip and unzip it.
 In a terminal, change directories into the unzipped directory.
 
-It is in here that you will make a directory `<my-corpus>` for the corpus you're using. An example is included in the folder `example/`. In `<my-corpus>` you should have a directory called `corpus` containing directories `training`, `dev`, and `test`, each containing a text file eg `training.txt`.  This is the format of the LDC AMR corpora, so you just have to put your LCD AMR corpus here and name the parent `corpus`. 
+It is in here that you will make a directory `<my-corpus>` for the corpus you're using. An example is included in the folder `example/`. In `<my-corpus>` you should have a directory called `corpus` containing directories `training`, `dev`, and `test`, each containing one or more text files.  This is the format of the LDC AMR corpora (the LDC2015E86 dataset, for example, has its training set in multiple text files, such as `amr-release-2.0-amrs-training-bolt.txt`), so you just have to put your LCD AMR corpus here and name the parent `corpus`. 
 In `<my-corpus>` you also need to put the initial word embeddings. Call the file `embeddings.txt`. See below for a description of the file format.
 
 You probably want to do a quick test run with the mini-example above before you do anything with your real corpus. Once you've checked that that's running correctly, you can run the pipeline on your corpus.
