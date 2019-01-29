@@ -60,7 +60,7 @@ To replicate our results, choose a subdirectory name for the output `<my-output>
 bash justDoIt.sh <my-corpus> <my-output>
 ```
 
-Make sure to run this from *inside* the `scripts` directory. This will preprocess the data, train the model, and evaluate both the dev and test sets. It will use non-joint training for the supertags and dependencies, and if after trying to parse the corpus for N hours there are any unparsed graphs, it will replace them with single-node dummy graphs.
+Make sure to run this from *inside* the `scripts` directory. This will preprocess the data, train the model, and evaluate both the dev and test sets. It will use non-joint training for the supertags and dependencies, and if after trying to parse the corpus for N hours there are any unparsed graphs, it will replace them with single-node dummy graphs. Note that this will run on the CPU; see instructions below on how to make the neural network code run on a GPU.
 
 The script that will allow you to control just about everything is `everything.sh`. To see your options, run it with the `-h` option to bring up the help menu:
 
