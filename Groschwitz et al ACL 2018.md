@@ -48,7 +48,7 @@ It is in here that you will make a directory `<my-corpus>` for the corpus you're
 In `<my-corpus>` you also need to put the initial word embeddings. Call the file `embeddings.txt`. See below for a description of the file format.
 
 In the end, the folder structure should look like the following image. Green folders already exist in the quick start version; grey folders will be automatically created when you run the parser. If you want to use a corpus different from the given toy example, you will need to create the other folders and files.
-![file_structure.jpg](https://bitbucket.org/repo/r5rjyK/images/1872902141-file_structure.jpg)
+![file_structure.jpg](https://bitbucket.org/repo/r5rjyK/images/1072176364-file_structure.jpg)
 
 You probably want to do a quick test run with the mini-example above before you do anything with your real corpus. Once you've checked that that's running correctly, you can run the pipeline on your corpus.
 
